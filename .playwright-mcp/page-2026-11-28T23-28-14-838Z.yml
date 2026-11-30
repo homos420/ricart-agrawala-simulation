@@ -1,0 +1,188 @@
+- generic [ref=f7e2]:
+  - button "Skip to main content"
+  - banner "Microsoft Azure" [ref=f7e3]:
+    - button "Show Microsoft Cloud menu" [ref=f7e5] [cursor=pointer]
+    - button "Show portal menu" [ref=f7e8] [cursor=pointer]
+    - heading [level=1] [ref=f7e11]:
+      - link "Microsoft Azure" [ref=f7e12] [cursor=pointer]:
+        - /url: "#home"
+    - search [ref=f7e15]:
+      - generic [ref=f7e17]:
+        - combobox "Search resources, services, and docs (G+/)" [ref=f7e21]
+        - generic:
+          - button "clear":
+            - img [aria-hidden] [ref=f7e22] [cursor=pointer]
+    - button "Copilot" [ref=f7e24] [cursor=pointer]
+    - generic [ref=f7e28]:
+      - button "Cloud Shell" [ref=f7e29] [cursor=pointer]
+      - button "Notifications" [ref=f7e33] [cursor=pointer]
+      - button "Settings" [ref=f7e36] [cursor=pointer]
+      - button "Support + Troubleshooting" [ref=f7e40] [cursor=pointer]
+      - button "Feedback" [ref=f7e43] [cursor=pointer]
+    - button "Account menu Currently signed in as chaabani.sidahmed1@gmail.com, under Default Directory (chaabanisidahmed1gmail.onmicrosoft.com) tenant" [ref=f7e47] [cursor=pointer]:
+      - 'generic "Name: Sidahmed Chaabani Email: chaabani.sidahmed1@gmail.com Directory: Default Directory (56f7125a-bf58-49b6-a288-cd21873a8de0) Domain: chaabanisidahmed1gmail.onmicrosoft.com Your sign in used multifactor authentication." [ref=f7e48]':
+        - generic [ref=f7e49]:
+          - generic [ref=f7e50]: chaabani.sidahmed1@gmail.com
+          - generic [ref=f7e51]: Default Directory (chaabanisidahmed1gmail.onmicrosoft.com)
+  - main [ref=f7e59]:
+    - generic [ref=f7e290]:
+      - navigation "Navigation history" [ref=f7e562]:
+        - navigation "breadcrumb" [ref=f7e565]:
+          - list [ref=f7e566]:
+            - listitem [ref=f7e567]:
+              - link "Home" [ref=f7e568] [cursor=pointer]:
+                - /url: "#home"
+            - listitem [ref=f7e606]:
+              - link "Create a virtual machine" [ref=f7e607] [cursor=pointer]:
+                - /url: "#create/Microsoft.VirtualMachine"
+      - generic [ref=f7e301]:
+        - region "Select a VM size" [ref=f7e649]:
+          - generic [ref=f7e614]:
+            - heading "Select a VM size" [level=2] [ref=f7e651]
+            - generic [ref=f7e615]:
+              - button "More content actions" [ref=f7e617] [cursor=pointer]
+              - button "Close content 'Select a VM size'" [active] [ref=f7e654] [cursor=pointer]
+        - iframe [ref=f7e648]:
+          - generic [ref=f10e14]:
+            - generic [ref=f10e17]:
+              - 'heading "Suggest VM sizes with Copilot (Preview) — Collapse panel VM size filters Showing 1568 VM sizes. | Subscription: Azure for Students | Region: East US | Current size: undefined | Image: Ubuntu Server 24.04 LTS Learn more about VM sizes Group by" [ref=f10e295]':
+                - generic [ref=f10e19]:
+                  - generic [ref=f10e20]:
+                    - button "Suggest VM sizes with Copilot (Preview) — Collapse panel" [ref=f10e23] [cursor=pointer]:
+                      - generic [ref=f10e32]: Suggest VM sizes with Copilot (Preview)
+                      - generic [aria-hidden] [ref=f10e33]: 
+                    - generic [ref=f10e36]:
+                      - generic [ref=f10e38]:
+                        - generic [aria-hidden] [ref=f10e40]: 
+                        - searchbox "Search virtual machine sizes" [ref=f10e41]
+                      - generic "VM size filters" [ref=f10e43]:
+                        - list [ref=f10e44]:
+                          - generic [ref=f10e45]:
+                            - listitem [ref=f10e46]:
+                              - 'button "Type Type : All" [ref=f10e48]':
+                                - generic [ref=f10e50]:
+                                  - generic [ref=f10e51]: Type
+                                  - generic [ref=f10e52]: ":"
+                                  - generic [ref=f10e53]: All
+                            - listitem [ref=f10e54]:
+                              - 'button "vCPUs vCPUs : All" [ref=f10e56]':
+                                - generic [ref=f10e58]:
+                                  - generic [ref=f10e59]: vCPUs
+                                  - generic [ref=f10e60]: ":"
+                                  - generic [ref=f10e61]: All
+                            - listitem [ref=f10e62]:
+                              - 'button "RAM (GiB) RAM (GiB) : All" [ref=f10e64]':
+                                - generic [ref=f10e66]:
+                                  - generic [ref=f10e67]: RAM (GiB)
+                                  - generic [ref=f10e68]: ":"
+                                  - generic [ref=f10e69]: All
+                            - listitem [ref=f10e70]:
+                              - 'button "Display cost Display cost : Monthly" [ref=f10e72]':
+                                - generic [ref=f10e74]:
+                                  - generic [ref=f10e75]: Display cost
+                                  - generic [ref=f10e76]: ":"
+                                  - generic [ref=f10e77]: Monthly
+                            - listitem [ref=f10e78]:
+                              - button "Add filter Add filter" [ref=f10e80]:
+                                - generic [ref=f10e81]: Add filter
+                    - generic [ref=f10e294]: "Showing 1568 VM sizes. | Subscription: Azure for Students | Region: East US | Current size: undefined | Image: Ubuntu Server 24.04 LTS"
+                    - link "Learn more about VM sizes" [ref=f10e99] [cursor=pointer]:
+                      - /url: https://go.microsoft.com/fwlink/?LinkId=2079861
+                  - generic [ref=f10e104]:
+                    - generic [ref=f10e105]: Group by
+                    - combobox "Group by" [ref=f10e107] [cursor=pointer]: Group by series
+              - treegrid "VM size selection" [ref=f10e296]:
+                - rowgroup [ref=f10e115]:
+                  - row [ref=f10e297]:
+                    - columnheader "Expand or collapse all groups SKU" [ref=f10e298]:
+                      - button [ref=f10e299] [cursor=pointer]:
+                        - generic [ref=f10e301]:
+                          - button "Expand or collapse all groups" [ref=f10e302]
+                          - text: SKU
+                      - separator [aria-hidden] [ref=f10e119]
+                    - columnheader "Action" [ref=f10e120]:
+                      - generic [ref=f10e121]:
+                        - generic "Action"
+                      - separator [aria-hidden] [ref=f10e122]
+                    - columnheader "Type" [ref=f10e123]:
+                      - button "Type" [ref=f10e124] [cursor=pointer]
+                      - separator [aria-hidden] [ref=f10e125]
+                    - columnheader "vCPUs" [ref=f10e126]:
+                      - button "vCPUs" [ref=f10e127] [cursor=pointer]
+                      - separator [aria-hidden] [ref=f10e131]
+                    - columnheader "RAM (GiB)" [ref=f10e132]:
+                      - button "RAM (GiB)" [ref=f10e133] [cursor=pointer]
+                      - separator [aria-hidden] [ref=f10e134]
+                    - columnheader "Data disks" [ref=f10e135]:
+                      - button "Data disks" [ref=f10e136] [cursor=pointer]
+                      - separator [aria-hidden] [ref=f10e137]
+                    - columnheader "Max IOPS" [ref=f10e138]:
+                      - button "Max IOPS" [ref=f10e139] [cursor=pointer]
+                      - separator [aria-hidden] [ref=f10e140]
+                    - columnheader "Local storage (GiB)" [ref=f10e141]:
+                      - button "Local storage (GiB)" [ref=f10e142] [cursor=pointer]
+                      - separator [aria-hidden] [ref=f10e143]
+                    - columnheader "Premium disk" [ref=f10e144]:
+                      - button "Premium disk" [ref=f10e145] [cursor=pointer]
+                      - separator [aria-hidden] [ref=f10e146]
+                    - columnheader "Year introduced" [ref=f10e147]:
+                      - button "Year introduced" [ref=f10e148] [cursor=pointer]
+                      - separator [aria-hidden] [ref=f10e149]
+                    - columnheader "Cost per month" [ref=f10e150]:
+                      - button "Cost per month" [ref=f10e151] [cursor=pointer]
+                      - separator [aria-hidden] [ref=f10e152]
+                    - columnheader "Status" [ref=f10e153]:
+                      - generic [ref=f10e154]:
+                        - generic "Status"
+                      - separator [aria-hidden] [ref=f10e155]
+                - rowgroup [ref=f10e156]:
+                  - row [level=1] [ref=f10e306]:
+                    - rowheader "test" [ref=f10e307]:
+                      - generic [ref=f10e308]:
+                        - button "Expand row" [ref=f10e310]
+                        - generic [ref=f10e315]:
+                          - generic [ref=f10e316]: D-Series v6 • Current
+                          - generic [ref=f10e317]: The 6th generation D family sizes recommended for your general purpose needs
+                  - row [level=1] [ref=f10e318]:
+                    - rowheader "test" [ref=f10e319]:
+                      - generic [ref=f10e320]:
+                        - button "Expand row" [ref=f10e322]
+                        - generic [ref=f10e327]:
+                          - generic [ref=f10e328]: D-Series v7 • Current
+                          - generic [ref=f10e329]: The latest generation D family sizes recommended for your general purpose needs
+                  - row [level=1] [ref=f10e330]:
+                    - rowheader "test" [ref=f10e331]:
+                      - generic [ref=f10e332]:
+                        - button "Expand row" [ref=f10e334]
+                        - generic [ref=f10e339]:
+                          - generic [ref=f10e340]: E-Series v6 • Current
+                          - generic [ref=f10e341]: The 6th generation E family sizes for your high memory needs
+                  - row [level=1] [ref=f10e342]:
+                    - rowheader "test" [ref=f10e343]:
+                      - generic [ref=f10e344]:
+                        - button "Expand row" [ref=f10e346]
+                        - generic [ref=f10e351]:
+                          - generic [ref=f10e352]: E-Series v7 • Current
+                          - generic [ref=f10e353]: The latest generation E family sizes for your high memory needs
+                  - row [level=1] [ref=f10e354]:
+                    - rowheader "test" [ref=f10e355]:
+                      - generic [ref=f10e356]:
+                        - button "Expand row" [ref=f10e358]
+                        - generic [ref=f10e363]:
+                          - generic [ref=f10e364]: Eb-Series v6 • Current
+                          - generic [ref=f10e365]: The 6th generation Eb family sizes for your high memory remote storage intensive needs
+                  - row [level=1] [ref=f10e366]:
+                    - rowheader "test" [ref=f10e367]:
+                      - generic [ref=f10e368]:
+                        - button "Expand row" [ref=f10e370]
+                        - generic [ref=f10e375]:
+                          - generic [ref=f10e376]: F-Series v7 • Current
+                          - generic [ref=f10e377]: The latest generation F family sizes recommended for your compute intensive workloads
+            - generic [ref=f10e272]:
+              - button "Select" [disabled] [ref=f10e274]
+              - generic [ref=f10e278]: Prices presented are estimates in your local currency or USD that include only Azure infrastructure costs and any discounts for the subscription and location. The prices don't include any applicable software costs. Final charges will appear in your local currency in cost analysis and billing views.
+              - generic [ref=f10e281]:
+                - link "View Azure pricing calculator." [ref=f10e282] [cursor=pointer]:
+                  - /url: https://go.microsoft.com/fwlink/?LinkId=2189385
+                - button [ref=f10e286] [cursor=pointer]:
+                  - button "Give feedback" [ref=f10e291]

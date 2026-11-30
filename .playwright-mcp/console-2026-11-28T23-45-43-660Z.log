@@ -1,0 +1,20 @@
+[      97ms] [WARNING] Failed to decode downloaded font: https://portal.azure.com/Content/fonts/segoe-ui/west-european/semibold/latest.woff2 @ https://portal.azure.com/Content/Dynamic/XOIdfM0XEcVt.js:33
+[      98ms] [WARNING] OTS parsing error: Failed to convert WOFF 2.0 font to SFNT @ https://portal.azure.com/Content/Dynamic/XOIdfM0XEcVt.js:33
+[      99ms] [WARNING] Failed to decode downloaded font: https://portal.azure.com/Content/fonts/segoe-ui/west-european/bold/latest.woff2 @ https://portal.azure.com/Content/Dynamic/XOIdfM0XEcVt.js:33
+[     100ms] [WARNING] OTS parsing error: Failed to convert WOFF 2.0 font to SFNT @ https://portal.azure.com/Content/Dynamic/XOIdfM0XEcVt.js:33
+[     235ms] [LOG] Extension: Microsoft_Azure_Capacity @ blob:https://portal.azure.com/caefa36b-34f9-4e43-925a-389764ded4bc:1
+[     881ms] [WARNING] Failed to decode downloaded font: https://portal.azure.com/Content/fonts/segoe-ui/west-european/semibold/latest.woff2 @ https://portal.azure.com/Content/Dynamic/KkWFQ_0Bks7b.js:13
+[     881ms] [WARNING] OTS parsing error: Failed to convert WOFF 2.0 font to SFNT @ https://portal.azure.com/Content/Dynamic/KkWFQ_0Bks7b.js:13
+[     882ms] [WARNING] Failed to decode downloaded font: https://portal.azure.com/Content/fonts/segoe-ui/west-european/bold/latest.woff2 @ https://portal.azure.com/Content/Dynamic/KkWFQ_0Bks7b.js:13
+[     882ms] [WARNING] OTS parsing error: Failed to convert WOFF 2.0 font to SFNT @ https://portal.azure.com/Content/Dynamic/KkWFQ_0Bks7b.js:13
+[     952ms] [WARNING] Failed to decode downloaded font: https://portal.azure.com/Content/fonts/segoe-ui/west-european/semibold/latest.woff2 @ https://portal.azure.com/#view/Microsoft_Azure_Capacity/QuotaMenuBlade/~/myQuotas:1
+[     952ms] [WARNING] OTS parsing error: Failed to convert WOFF 2.0 font to SFNT @ https://portal.azure.com/#view/Microsoft_Azure_Capacity/QuotaMenuBlade/~/myQuotas:1
+[     952ms] [WARNING] Failed to decode downloaded font: https://portal.azure.com/Content/fonts/segoe-ui/west-european/bold/latest.woff2 @ https://portal.azure.com/#view/Microsoft_Azure_Capacity/QuotaMenuBlade/~/myQuotas:1
+[     952ms] [WARNING] OTS parsing error: Failed to convert WOFF 2.0 font to SFNT @ https://portal.azure.com/#view/Microsoft_Azure_Capacity/QuotaMenuBlade/~/myQuotas:1
+[    1120ms] [WARNING] Failed to decode downloaded font: https://portal.azure.com/Content/fonts/segoe-ui/west-european/semibold/latest.woff2 @ https://portal.azure.com/#view/Microsoft_Azure_Capacity/QuotaMenuBlade/~/myQuotas:1
+[    1120ms] [WARNING] OTS parsing error: Failed to convert WOFF 2.0 font to SFNT @ https://portal.azure.com/#view/Microsoft_Azure_Capacity/QuotaMenuBlade/~/myQuotas:1
+[    1120ms] [WARNING] Failed to decode downloaded font: https://portal.azure.com/Content/fonts/segoe-ui/west-european/bold/latest.woff2 @ https://portal.azure.com/#view/Microsoft_Azure_Capacity/QuotaMenuBlade/~/myQuotas:1
+[    1121ms] [WARNING] OTS parsing error: Failed to convert WOFF 2.0 font to SFNT @ https://portal.azure.com/#view/Microsoft_Azure_Capacity/QuotaMenuBlade/~/myQuotas:1
+[    1724ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://portal.azure.com/Content/Dynamic/pqFql6ALUoih.js:199
+[    2949ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'. @ :1
+[    2949ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'battery'. @ :1

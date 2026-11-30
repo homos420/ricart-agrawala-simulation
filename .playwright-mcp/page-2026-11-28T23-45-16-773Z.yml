@@ -1,0 +1,299 @@
+- generic [ref=f7e1]:
+  - generic [ref=f7e2]:
+    - button "Skip to main content"
+    - banner "Microsoft Azure" [ref=f7e3]:
+      - button "Show Microsoft Cloud menu" [ref=f7e5] [cursor=pointer]
+      - button "Show portal menu" [ref=f7e8] [cursor=pointer]
+      - heading [level=1] [ref=f7e11]:
+        - link "Microsoft Azure" [ref=f7e12] [cursor=pointer]:
+          - /url: "#home"
+      - search [ref=f7e15]:
+        - generic [ref=f7e17]:
+          - combobox "Search resources, services, and docs (G+/)" [ref=f7e21]
+          - generic:
+            - button "clear":
+              - img [aria-hidden] [ref=f7e22] [cursor=pointer]
+      - button "Copilot" [ref=f7e24] [cursor=pointer]
+      - generic [ref=f7e28]:
+        - button "Cloud Shell" [ref=f7e29] [cursor=pointer]
+        - button "Notifications" [ref=f7e33] [cursor=pointer]
+        - button "Settings" [ref=f7e36] [cursor=pointer]
+        - button "Support + Troubleshooting" [ref=f7e40] [cursor=pointer]
+        - button "Feedback" [ref=f7e43] [cursor=pointer]
+      - button "Account menu Currently signed in as chaabani.sidahmed1@gmail.com, under Default Directory (chaabanisidahmed1gmail.onmicrosoft.com) tenant" [ref=f7e47] [cursor=pointer]:
+        - 'generic "Name: Sidahmed Chaabani Email: chaabani.sidahmed1@gmail.com Directory: Default Directory (56f7125a-bf58-49b6-a288-cd21873a8de0) Domain: chaabanisidahmed1gmail.onmicrosoft.com Your sign in used multifactor authentication." [ref=f7e48]':
+          - generic [ref=f7e49]:
+            - generic [ref=f7e50]: chaabani.sidahmed1@gmail.com
+            - generic [ref=f7e51]: Default Directory (chaabanisidahmed1gmail.onmicrosoft.com)
+    - generic [ref=f7e58]:
+      - main [ref=f7e59]:
+        - generic [ref=f7e290]:
+          - navigation "Navigation history" [ref=f7e856]:
+            - navigation "breadcrumb" [ref=f7e859]:
+              - list [ref=f7e860]:
+                - listitem [ref=f7e861]:
+                  - link "Home" [ref=f7e862] [cursor=pointer]:
+                    - /url: "#home"
+          - generic [ref=f7e301]:
+            - region "Create a virtual machine" [ref=f7e864]:
+              - generic [ref=f7e870]:
+                - heading "Create a virtual machine" [level=2] [ref=f7e871]
+                - generic [ref=f7e872]:
+                  - button "More content actions" [ref=f7e874] [cursor=pointer]
+                  - button "Close content 'Create a virtual machine'" [ref=f7e880] [cursor=pointer]
+            - iframe [ref=f7e896]:
+              - generic [ref=f18e6]:
+                - region [ref=f18e11]:
+                  - generic [ref=f18e12]:
+                    - generic [aria-hidden] [ref=f18e14]: 
+                    - alert [ref=f18e15]:
+                      - button "Validation failed. View error details" [ref=f18e18] [cursor=pointer]:
+                        - text: Validation failed. View error details
+                        - generic [aria-hidden] [ref=f18e19]: 
+                    - button "Close" [ref=f18e20] [cursor=pointer]:
+                      - generic [aria-hidden] [ref=f18e22]: 
+                - generic [ref=f18e27]:
+                  - tablist [ref=f18e28]:
+                    - tab "Basics" [ref=f18e29] [cursor=pointer]
+                    - tab "Disks" [ref=f18e34] [cursor=pointer]
+                    - tab "Networking" [ref=f18e39] [cursor=pointer]
+                    - tab "Management" [ref=f18e44] [cursor=pointer]
+                    - tab "Monitoring" [ref=f18e49] [cursor=pointer]
+                    - tab "Advanced" [ref=f18e54] [cursor=pointer]
+                    - tab "Tags" [ref=f18e59] [cursor=pointer]
+                    - tab "Review + create" [selected] [ref=f18e64] [cursor=pointer]
+                  - text: "* * * * * * * * * * * * * * * * * * * *"
+                  - tabpanel "Review + create" [ref=f18e69]:
+                    - generic [ref=f18e71]:
+                      - button "View automation template" [ref=f18e72] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=f18e73]: 
+                        - text: View automation template
+                      - generic [ref=f18e74]:
+                        - generic [ref=f18e76]:
+                          - generic [ref=f18e77]:
+                            - heading "Price" [level=3] [ref=f18e78]
+                            - generic [ref=f18e81]:
+                              - generic [ref=f18e83]:
+                                - generic [ref=f18e84]: 1 X Standard D2als_v7
+                                - generic [ref=f18e85]: by Microsoft
+                                - generic [ref=f18e86]:
+                                  - link "Terms of use" [ref=f18e87] [cursor=pointer]:
+                                    - /url: https://azure.microsoft.com/support/legal/
+                                  - text: "|"
+                                  - link "Privacy policy" [ref=f18e88] [cursor=pointer]:
+                                    - /url: https://go.microsoft.com/fwlink/?linkid=512132
+                              - generic [ref=f18e90]:
+                                - generic [ref=f18e91]:
+                                  - generic [ref=f18e92]: Subscription credits apply
+                                  - tooltip "You may use your Azure monetary commitment funds or subscription credits for these purchases." [ref=f18e93] [cursor=pointer]: 
+                                - generic [ref=f18e94]: 0.0944 USD/hr
+                          - generic [ref=f18e97]:
+                            - heading "TERMS" [level=3] [ref=f18e98]
+                            - generic [ref=f18e99]:
+                              - generic [ref=f18e100]:
+                                - text: By clicking "Create", I (a) agree to the legal terms and privacy statement(s) associated with the Marketplace offering(s) listed above; (b) authorize Microsoft to bill my current payment method for the fees associated with the offering(s), with the same billing frequency as my Azure subscription; and (c) agree that Microsoft may share my contact, usage and transactional information with the provider(s) of the offering(s) for support, billing and other transactional activities. Microsoft does not provide rights for third-party offerings. See the
+                                - link "Azure Marketplace Terms" [ref=f18e101] [cursor=pointer]:
+                                  - /url: https://azure.microsoft.com/support/legal/marketplace-terms/
+                                - text: for additional details.
+                              - generic [ref=f18e102]:
+                                - generic [ref=f18e103]: Name
+                                - textbox "Name" [disabled] [ref=f18e109]: Sidahmed Chaabani
+                              - generic [ref=f18e110]:
+                                - generic [ref=f18e111]: Preferred e-mail address
+                                - textbox "Preferred e-mail address" [disabled] [ref=f18e117]: chaabani.sidahmed1@gmail.com
+                              - generic [ref=f18e118]:
+                                - generic [ref=f18e119]: Preferred phone number
+                                - textbox "Preferred phone number" [ref=f18e125]
+                        - generic [ref=f18e128]:
+                          - generic [aria-hidden] [ref=f18e130]: 
+                          - status [ref=f18e131]:
+                            - generic [ref=f18e132]: You have set SSH port(s) open to the internet. This is only recommended for testing. If you want to change this setting, go back to Basics tab.
+                        - generic [ref=f18e134]:
+                          - generic [ref=f18e135]:
+                            - heading "Basics" [level=3] [ref=f18e136]
+                            - generic [ref=f18e137]:
+                              - generic [ref=f18e138]: Subscription
+                              - generic [ref=f18e140]: Azure for Students
+                            - generic [ref=f18e142]:
+                              - generic [ref=f18e143]: Resource group
+                              - generic [ref=f18e145]: homos
+                            - generic [ref=f18e147]:
+                              - generic [ref=f18e148]: Virtual machine name
+                              - generic [ref=f18e150]: homos
+                            - generic [ref=f18e152]:
+                              - generic [ref=f18e153]: Region
+                              - generic [ref=f18e155]: France Central
+                            - generic [ref=f18e157]:
+                              - generic [ref=f18e158]: Availability options
+                              - generic [ref=f18e160]: No infrastructure redundancy required
+                            - generic [ref=f18e162]:
+                              - generic [ref=f18e163]: Security type
+                              - generic [ref=f18e165]: Trusted launch virtual machines
+                            - generic [ref=f18e167]:
+                              - generic [ref=f18e168]: Enable secure boot
+                              - generic [ref=f18e170]: "Yes"
+                            - generic [ref=f18e172]:
+                              - generic [ref=f18e173]: Enable vTPM
+                              - generic [ref=f18e175]: "Yes"
+                            - generic [ref=f18e177]:
+                              - generic [ref=f18e178]: Integrity monitoring
+                              - generic [ref=f18e180]: "No"
+                            - generic [ref=f18e182]:
+                              - generic [ref=f18e183]: Image
+                              - generic [ref=f18e185]: Ubuntu Server 24.04 LTS
+                            - generic [ref=f18e187]:
+                              - generic [ref=f18e188]: Size
+                              - generic [ref=f18e190]: Standard D2als_v7
+                            - generic [ref=f18e192]:
+                              - generic [ref=f18e193]: VM architecture
+                              - generic [ref=f18e195]: x64
+                            - generic [ref=f18e197]:
+                              - generic [ref=f18e198]: Authentication type
+                              - generic [ref=f18e200]: SSH public key
+                            - generic [ref=f18e202]:
+                              - generic [ref=f18e203]: Username
+                              - generic [ref=f18e205]: azureuser
+                            - generic [ref=f18e207]:
+                              - generic [ref=f18e208]: SSH key format
+                              - generic [ref=f18e210]: Ed25519
+                            - generic [ref=f18e212]:
+                              - generic [ref=f18e213]: Key pair name
+                              - generic [ref=f18e215]: Custom public key
+                            - generic [ref=f18e217]:
+                              - generic [ref=f18e218]: Public inbound ports
+                              - generic [ref=f18e220]: HTTP (80), HTTPS (443), SSH (22)
+                            - generic [ref=f18e222]:
+                              - generic [ref=f18e223]: Priority
+                              - generic [ref=f18e225]: On-demand
+                          - generic [ref=f18e227]:
+                            - heading "Disks" [level=3] [ref=f18e228]
+                            - generic [ref=f18e229]:
+                              - generic [ref=f18e230]: OS disk size
+                              - generic [ref=f18e232]: Image default
+                            - generic [ref=f18e234]:
+                              - generic [ref=f18e235]: OS disk type
+                              - generic [ref=f18e237]: Premium_LRS
+                            - generic [ref=f18e239]:
+                              - generic [ref=f18e240]: Use managed disks
+                              - generic [ref=f18e242]: "Yes"
+                            - generic [ref=f18e244]:
+                              - generic [ref=f18e245]: Delete OS disk with VM
+                              - generic [ref=f18e247]: "Yes"
+                            - generic [ref=f18e249]:
+                              - generic [ref=f18e250]: Ephemeral OS disk
+                              - generic [ref=f18e252]: None
+                          - generic [ref=f18e254]:
+                            - heading "Networking" [level=3] [ref=f18e255]
+                            - generic [ref=f18e256]:
+                              - generic [ref=f18e257]: Virtual network
+                              - generic [ref=f18e259]: (new) vnet-francecentral-1
+                            - generic [ref=f18e261]:
+                              - generic [ref=f18e262]: Subnet
+                              - generic [ref=f18e264]: (new) snet-francecentral-1
+                            - generic [ref=f18e266]:
+                              - generic [ref=f18e267]: Public IP
+                              - generic [ref=f18e269]: (new) homos-ip
+                            - generic [ref=f18e271]:
+                              - generic [ref=f18e272]: NIC Network security group
+                              - generic [ref=f18e274]: "-"
+                            - generic [ref=f18e276]:
+                              - generic [ref=f18e277]: Accelerated networking
+                              - generic [ref=f18e279]: "On"
+                            - generic [ref=f18e281]:
+                              - generic [ref=f18e282]: Place this virtual machine behind an existing load balancing solution?
+                              - generic [ref=f18e284]: "No"
+                            - generic [ref=f18e286]:
+                              - generic [ref=f18e287]: Delete public IP and NIC when VM is deleted
+                              - generic [ref=f18e289]: Disabled
+                          - generic [ref=f18e291]:
+                            - heading "Management" [level=3] [ref=f18e292]
+                            - generic [ref=f18e293]:
+                              - generic [ref=f18e294]: System assigned managed identity
+                              - generic [ref=f18e296]: "Off"
+                            - generic [ref=f18e298]:
+                              - generic [ref=f18e299]: Login with Microsoft Entra ID
+                              - generic [ref=f18e301]: "Off"
+                            - generic [ref=f18e303]:
+                              - generic [ref=f18e304]: Backup
+                              - generic [ref=f18e306]: "Off"
+                            - generic [ref=f18e308]:
+                              - generic [ref=f18e309]: Site Recovery
+                              - generic [ref=f18e311]: "Off"
+                            - generic [ref=f18e313]:
+                              - generic [ref=f18e314]: Enable periodic assessment
+                              - generic [ref=f18e316]: "Off"
+                            - generic [ref=f18e318]:
+                              - generic [ref=f18e319]: Enable hotpatch
+                              - generic [ref=f18e321]: "Off"
+                            - generic [ref=f18e323]:
+                              - generic [ref=f18e324]: Patch orchestration options
+                              - generic [ref=f18e326]: Image default
+                            - generic [ref=f18e328]:
+                              - generic [ref=f18e329]: Auto-shutdown
+                              - generic [ref=f18e331]: "Off"
+                            - generic [ref=f18e333]:
+                              - generic [ref=f18e334]: Enforcement mode for IMDS
+                              - generic [ref=f18e336]: Disabled
+                            - generic [ref=f18e338]:
+                              - generic [ref=f18e339]: Enforcement mode for WireServer
+                              - generic [ref=f18e341]: Disabled
+                            - generic [ref=f18e343]:
+                              - generic [ref=f18e344]: Enable hibernation
+                              - generic [ref=f18e346]: "Off"
+                          - generic [ref=f18e348]:
+                            - heading "Monitoring" [level=3] [ref=f18e349]
+                            - generic [ref=f18e350]:
+                              - generic [ref=f18e351]: Alerts
+                              - generic [ref=f18e353]: "Off"
+                            - generic [ref=f18e355]:
+                              - generic [ref=f18e356]: Boot diagnostics
+                              - generic [ref=f18e358]: "On"
+                            - generic [ref=f18e360]:
+                              - generic [ref=f18e361]: Enable OS guest diagnostics
+                              - generic [ref=f18e363]: "Off"
+                            - generic [ref=f18e365]:
+                              - generic [ref=f18e366]: Enable application health monitoring
+                              - generic [ref=f18e368]: "Off"
+                          - generic [ref=f18e370]:
+                            - heading "Advanced" [level=3] [ref=f18e371]
+                            - generic [ref=f18e372]:
+                              - generic [ref=f18e373]: Extensions
+                              - generic [ref=f18e375]: None
+                            - generic [ref=f18e377]:
+                              - generic [ref=f18e378]: VM applications
+                              - generic [ref=f18e380]: None
+                            - generic [ref=f18e382]:
+                              - generic [ref=f18e383]: Cloud init
+                              - generic [ref=f18e385]: "No"
+                            - generic [ref=f18e387]:
+                              - generic [ref=f18e388]: Capacity reservation group
+                              - generic [ref=f18e390]: None
+                            - generic [ref=f18e392]:
+                              - generic [ref=f18e393]: Disk controller type
+                              - generic [ref=f18e395]: NVMe
+                - generic [ref=f18e399]:
+                  - 'button "Previous: Tags" [ref=f18e400] [cursor=pointer]':
+                    - generic [ref=f18e401]: Previous
+                  - button "Next step of the form" [disabled] [ref=f18e404]:
+                    - generic [ref=f18e405]: Next
+                  - button "Create" [disabled] [ref=f18e408]
+                  - button "Give feedback" [ref=f18e413] [cursor=pointer]:
+                    - generic [aria-hidden] [ref=f18e414]: 
+                    - text: Give feedback
+      - complementary "Errors" [ref=f7e897]:
+        - region "Errors" [ref=f7e925]:
+          - generic [ref=f7e931]:
+            - heading "Errors" [level=2] [ref=f7e932]
+            - button "Close content 'Errors'" [active] [ref=f7e935] [cursor=pointer]
+        - iframe [ref=f7e951]:
+          - progressbar "Loading error details..." [ref=f21e9]
+  - generic:
+    - generic:
+      - generic: Context pane closed.
+      - generic: Context pane opened and loading...
+      - generic: Context pane is ready.
+    - generic: Content closed.
+    - generic:
+      - generic: Content is loading.
+      - generic: Content is ready.
+      - generic: Content is ready.

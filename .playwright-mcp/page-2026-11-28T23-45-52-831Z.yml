@@ -1,0 +1,133 @@
+- generic [ref=f12e1]:
+  - generic [ref=f12e2]:
+    - button "Skip to main content"
+    - banner "Microsoft Azure" [ref=f12e3]:
+      - button "Show Microsoft Cloud menu" [ref=f12e5] [cursor=pointer]
+      - button "Show portal menu" [ref=f12e8] [cursor=pointer]
+      - heading [level=1] [ref=f12e11]:
+        - link "Microsoft Azure" [ref=f12e12] [cursor=pointer]:
+          - /url: "#home"
+      - search [ref=f12e15]:
+        - generic [ref=f12e17]:
+          - combobox "Search resources, services, and docs (G+/)" [ref=f12e21]
+          - generic:
+            - button "clear":
+              - img [aria-hidden] [ref=f12e22] [cursor=pointer]
+      - button "Copilot" [ref=f12e24] [cursor=pointer]
+      - generic [ref=f12e28]:
+        - button "Cloud Shell" [ref=f12e29] [cursor=pointer]
+        - button "Notifications" [ref=f12e33] [cursor=pointer]
+        - button "Settings" [ref=f12e36] [cursor=pointer]
+        - button "Support + Troubleshooting" [ref=f12e40] [cursor=pointer]
+        - button "Feedback" [ref=f12e43] [cursor=pointer]
+      - button "Account menu Currently signed in as chaabani.sidahmed1@gmail.com, under Default Directory (chaabanisidahmed1gmail.onmicrosoft.com) tenant" [ref=f12e47] [cursor=pointer]:
+        - 'generic "Name: Sidahmed Chaabani Email: chaabani.sidahmed1@gmail.com Directory: Default Directory (56f7125a-bf58-49b6-a288-cd21873a8de0) Domain: chaabanisidahmed1gmail.onmicrosoft.com Your sign in used multifactor authentication." [ref=f12e48]':
+          - generic [ref=f12e49]:
+            - generic [ref=f12e50]: chaabani.sidahmed1@gmail.com
+            - generic [ref=f12e51]: Default Directory (chaabanisidahmed1gmail.onmicrosoft.com)
+    - main [ref=f12e59]:
+      - generic [ref=f12e60]:
+        - navigation "Navigation history" [ref=f12e63]:
+          - navigation "breadcrumb" [ref=f12e65]:
+            - list [ref=f12e66]:
+              - listitem [ref=f12e67]:
+                - link "Home" [ref=f12e68] [cursor=pointer]:
+                  - /url: "#home"
+              - listitem [ref=f12e139]:
+                - link "Quotas" [ref=f12e140] [cursor=pointer]:
+                  - /url: "#view/Microsoft_Azure_Capacity/QuotaMenuBlade/~/overview"
+        - generic [ref=f12e69]:
+          - region "Quotas | My quotas Quotas" [ref=f12e142]:
+            - generic "Quotas | My quotas Quotas" [ref=f12e144]:
+              - generic [ref=f12e149]:
+                - generic [ref=f12e150]:
+                  - heading "Quotas | My quotas" [level=2] [ref=f12e151]
+                  - generic [ref=f12e152]:
+                    - button "More content actions" [ref=f12e154] [cursor=pointer]
+                    - button "Close content 'Quotas | My quotas'" [ref=f12e160] [cursor=pointer]
+                - generic [ref=f12e165]: Quotas
+            - generic [ref=f12e75]:
+              - generic [ref=f12e172]:
+                - generic [ref=f12e173]:
+                  - generic "Search box" [ref=f12e178]:
+                    - searchbox "Search box" [active] [ref=f12e183]
+                  - button "Collapse all headers" [ref=f12e184]
+                - list "Quotas" [ref=f12e189]:
+                  - listitem "Quick Access" [ref=f12e190]:
+                    - list "List of items for Quick Access group" [ref=f12e191]:
+                      - listitem [ref=f12e192]:
+                        - link "Overview" [ref=f12e193] [cursor=pointer]:
+                          - /url: "#view/Microsoft_Azure_Capacity/QuotaMenuBlade/~/overview"
+                  - listitem "Settings" [ref=f12e198]:
+                    - button "Toggle Settings" [expanded] [ref=f12e199] [cursor=pointer]:
+                      - generic [ref=f12e203]: Settings
+                    - list "List of items for Settings group" [ref=f12e204]:
+                      - listitem [ref=f12e205]:
+                        - link "My quotas Add My quotas to Favorites" [ref=f12e206] [cursor=pointer]:
+                          - /url: "#view/Microsoft_Azure_Capacity/QuotaMenuBlade/~/myQuotas"
+                          - generic [ref=f12e210]: My quotas
+                          - button "Add My quotas to Favorites" [ref=f12e211]
+                      - listitem [ref=f12e214]:
+                        - link "Quota groups Add Quota groups to Favorites" [ref=f12e215] [cursor=pointer]:
+                          - /url: "#view/Microsoft_Azure_Capacity/QuotaMenuBlade/~/quotaGroups"
+                          - generic [ref=f12e219]: Quota groups
+                          - button "Add Quota groups to Favorites" [ref=f12e220]
+                      - listitem [ref=f12e223]:
+                        - link "Fired alerts (Preview) Add Fired alerts (Preview) to Favorites" [ref=f12e224] [cursor=pointer]:
+                          - /url: "#view/Microsoft_Azure_Capacity/QuotaMenuBlade/~/firedAlertRules"
+                          - generic [ref=f12e228]: Fired alerts (Preview)
+                          - button "Add Fired alerts (Preview) to Favorites" [ref=f12e229]
+                      - listitem [ref=f12e232]:
+                        - link "Alert rules (Preview) Add Alert rules (Preview) to Favorites" [ref=f12e233] [cursor=pointer]:
+                          - /url: "#view/Microsoft_Azure_Capacity/QuotaMenuBlade/~/quotaAlertRules"
+                          - generic [ref=f12e237]: Alert rules (Preview)
+                          - button "Add Alert rules (Preview) to Favorites" [ref=f12e238]
+                - generic [ref=f12e241]: Add or remove favorites by pressing Ctrl+Shift+F
+              - button "Hide the menu for Quotas" [expanded] [ref=f12e242] [cursor=pointer]
+          - iframe [ref=f12e255]:
+            - generic [ref=f14e7]:
+              - menubar [ref=f14e11]:
+                - menuitem "New Quota Request" [disabled] [ref=f14e12]:
+                  - generic [ref=f14e13]:
+                    - generic [aria-hidden] [ref=f14e14]: 
+                    - generic [ref=f14e15]: New Quota Request
+                    - generic [aria-hidden] [ref=f14e17]: 
+                - menuitem "Refresh" [ref=f14e18] [cursor=pointer]:
+                  - generic [ref=f14e19]:
+                    - generic [aria-hidden] [ref=f14e20]: 
+                    - generic [ref=f14e21]: Refresh
+                - menuitem "Download" [disabled] [ref=f14e23]:
+                  - generic [ref=f14e24]:
+                    - generic [aria-hidden] [ref=f14e25]: 
+                    - generic [ref=f14e26]: Download
+                    - generic [aria-hidden] [ref=f14e28]: 
+              - generic [ref=f14e31]:
+                - generic [ref=f14e33]:
+                  - generic [aria-hidden] [ref=f14e35]: 
+                  - searchbox "Search. Results will update as you type." [ref=f14e36]
+                - 'button "Open Provider dropdown Provider : Compute" [ref=f14e40]':
+                  - generic [ref=f14e42]:
+                    - generic [ref=f14e43]: Provider
+                    - generic [ref=f14e44]: ":"
+                    - generic [ref=f14e45]: Compute
+                - 'button "Open Subscription dropdown Subscription : Azure for Students" [ref=f14e49]':
+                  - generic [ref=f14e51]:
+                    - generic [ref=f14e52]: Subscription
+                    - generic [ref=f14e53]: ":"
+                    - generic [ref=f14e54]: Azure for Students
+                - 'button "Open Region dropdown Region : All" [ref=f14e57]':
+                  - generic [ref=f14e59]:
+                    - generic [ref=f14e60]: Region
+                    - generic [ref=f14e61]: ":"
+                    - generic [ref=f14e62]: All
+                - 'button "Open Usage dropdown Usage : Show all" [ref=f14e66]':
+                  - generic [ref=f14e68]:
+                    - generic [ref=f14e69]: Usage
+                    - generic [ref=f14e70]: ":"
+                    - generic [ref=f14e71]: Show all
+  - generic:
+    - generic: Content closed.
+    - generic:
+      - generic: Content is loading.
+      - generic: Content is ready.
+      - generic: Content is ready.

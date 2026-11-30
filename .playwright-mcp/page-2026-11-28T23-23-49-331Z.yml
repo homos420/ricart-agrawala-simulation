@@ -1,0 +1,703 @@
+- generic [ref=e2]:
+  - generic [ref=e4]:
+    - generic [ref=e6]:
+      - link "Skip to main content" [ref=e7] [cursor=pointer]:
+        - /url: "#mainContent"
+      - banner [ref=e8]:
+        - generic [ref=e9]:
+          - generic [ref=e11]:
+            - link "Microsoft" [ref=e13] [cursor=pointer]:
+              - /url: https://www.microsoft.com
+              - img "Microsoft" [ref=e14]
+            - link "Azure" [ref=e16] [cursor=pointer]:
+              - /url: https://azure.microsoft.com/en-us
+          - navigation "Contextual menu" [ref=e20]:
+            - generic [ref=e22]:
+              - generic [ref=e23]:
+                - button "Explore " [ref=e26] [cursor=pointer]:
+                  - text: Explore
+                  - generic [ref=e27]: 
+                - text:     
+              - button "More " [ref=e31] [cursor=pointer]:
+                - text: More
+                - generic [ref=e32]: 
+          - generic [ref=e34]:
+            - generic [ref=e35]:
+              - text: 
+              - button "Search Azure" [ref=e36] [cursor=pointer]:
+                - generic [ref=e37]: 
+              - status [ref=e39]
+            - link "Learn" [ref=e40] [cursor=pointer]:
+              - /url: https://learn.microsoft.com/azure
+            - link "Support" [ref=e41] [cursor=pointer]:
+              - /url: https://azure.microsoft.com/en-us/support/
+            - link "Contact Sales" [ref=e42] [cursor=pointer]:
+              - /url: https://azure.microsoft.com/en-us/contact
+            - link "Get started with Azure" [ref=e43] [cursor=pointer]:
+              - /url: https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account
+            - link "Sign in" [ref=e44] [cursor=pointer]:
+              - /url: https://portal.azure.com/
+    - main [ref=e46]:
+      - generic [ref=e49]:
+        - generic [ref=e50]:
+          - generic [ref=e51]:
+            - button "Pause background video,Microsoft Azure" [ref=e52] [cursor=pointer]:
+              - generic [ref=e53]: 
+            - generic "Hero-ACOM-HP-Ignite-Animation" [ref=e54]
+          - generic [ref=e61]:
+            - generic [ref=e62]: AZURE. YOUR INTELLIGENT CLOUD.
+            - heading "Don’t miss what Microsoft Ignite revealed for Azure" [level=1] [ref=e65]
+            - generic [ref=e67]: Watch sessions and explore resources on demand for the Azure announcements, product updates, demos, and expert perspectives from the week.
+            - generic [ref=e69]:
+              - 'link "Get started with Azure: Build in the cloud with an Azure account" [ref=e70] [cursor=pointer]':
+                - /url: https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account
+                - generic [ref=e71]: Get started with Azure
+              - 'link "Watch on demand: Browse our session catalog to explore all the learning opportunities available." [ref=e72] [cursor=pointer]':
+                - /url: https://go.microsoft.com/fwlink/?LinkId=2387724&clcid=0x409
+                - generic [ref=e73]: Watch on demand
+        - generic [ref=e76]:
+          - navigation "In page quick links" [ref=e78]:
+            - generic [ref=e79]:
+              - text: 
+              - generic "Featured news " [ref=e80]:
+                - generic [ref=e81]:
+                  - list [ref=e83]:
+                    - listitem [ref=e84]:
+                      - link "Featured news" [ref=e85] [cursor=pointer]:
+                        - /url: "#featured-news"
+                    - listitem [ref=e86]:
+                      - link "Solutions" [ref=e87] [cursor=pointer]:
+                        - /url: "#solutions"
+                    - listitem [ref=e88]:
+                      - link "Products and services" [ref=e89] [cursor=pointer]:
+                        - /url: "#products-and-services"
+                    - listitem [ref=e90]:
+                      - link "Resources by role" [ref=e91] [cursor=pointer]:
+                        - /url: "#resources-by-role"
+                    - listitem [ref=e92]:
+                      - link "Customer stories" [ref=e93] [cursor=pointer]:
+                        - /url: "#customer-stories"
+                  - generic:
+                    - text: 
+                    - button [aria-hidden] [ref=e94] [cursor=pointer]: 
+            - 'link "Get started with Azure: Build in the cloud with an Azure account" [ref=e96] [cursor=pointer]':
+              - /url: https://azure.microsoft.com/en-us/free
+              - generic [ref=e97]: Get started with Azure
+          - generic [ref=e98]:
+            - generic [ref=e107]:
+              - generic [ref=e115]:
+                - heading "Ask Microsoft" [level=2] [ref=e119]
+                - generic [ref=e121]: Need help finding a product or solution? Try Ask Microsoft.
+              - search [ref=e122]:
+                - generic [ref=e124]:
+                  - searchbox "Ask a question about Azure." [ref=e125]
+                  - button "Submit" [disabled] [ref=e126]
+                - list [ref=e132]:
+                  - listitem [ref=e133]:
+                    - 'button "How can I try Azure? : Ask Microsoft a work question or make a request" [ref=e134] [cursor=pointer]': How can I try Azure?
+                  - listitem [ref=e135]:
+                    - 'button "How will Microsoft Foundry help my business? : Ask Microsoft a work question or make a request" [ref=e136] [cursor=pointer]': How will Microsoft Foundry help my business?
+            - generic [ref=e140]:
+              - generic [ref=e146]:
+                - generic [ref=e147]: FEATURED NEWS
+                - heading "Discover what’s happening on Azure" [level=2] [ref=e150]
+              - generic [ref=e152]:
+                - generic [ref=e153]:
+                  - generic [ref=e159]:
+                    - generic [ref=e160]:
+                      - heading "What's new in Azure, the platform purpose-built for AI" [level=3] [ref=e165]
+                      - generic [ref=e167]: See how Azure Catalyst, Azure HorizonDB, and other Azure innovations help you modernize your estate and build AI apps securely, on your terms.
+                    - link "Read the blog ⁠ about Microsoft Azure" [ref=e171] [cursor=pointer]:
+                      - /url: https://go.microsoft.com/fwlink/?LinkId=2387740&clcid=0x409
+                      - generic [aria-hidden] [ref=e173]: 
+                      - generic [ref=e174]: Read the blog ⁠
+                  - generic [ref=e180]:
+                    - generic [ref=e182]:
+                      - 'heading "Introducing Microsoft IQ: Put your organization''s intelligence to work" [level=3] [ref=e186]'
+                      - generic [ref=e188]: AI that understands your business and acts on live data, so value compounds with every agent.
+                    - generic [ref=e190]:
+                      - 'link "Read the blog ⁠: Ignite launch blog" [ref=e191] [cursor=pointer]':
+                        - /url: https://go.microsoft.com/fwlink/?LinkId=2388201&clcid=0x409
+                        - generic [aria-hidden] [ref=e193]: 
+                        - generic [ref=e194]: Read the blog
+                      - 'link "Explore the product ⁠: Microsoft IQ" [ref=e195] [cursor=pointer]':
+                        - /url: https://go.microsoft.com/fwlink/?LinkId=2371301&clcid=0x409
+                        - generic [aria-hidden] [ref=e197]: 
+                        - generic [ref=e198]: Explore the product
+                  - generic [ref=e204]:
+                    - generic [ref=e206]:
+                      - heading "Azure Cobalt 200 VMs, proven on real workloads and built for the agentic era" [level=3] [ref=e210]
+                      - generic [ref=e212]: Cobalt 200 VMs are generally available. More performance and efficiency for your next solution.
+                    - generic [ref=e214]:
+                      - link "Read the blog- Azure Compute & Microsoft Community Hub" [ref=e215] [cursor=pointer]:
+                        - /url: https://go.microsoft.com/fwlink/?LinkId=2387640&clcid=0x409
+                        - generic [aria-hidden] [ref=e217]: 
+                        - generic [ref=e218]: Read the blog
+                      - 'link "Explore now ⁠: Silicon Systems" [ref=e219] [cursor=pointer]':
+                        - /url: https://azure.microsoft.com/en-us/explore/global-infrastructure/silicon-systems
+                        - generic [aria-hidden] [ref=e221]: 
+                        - generic [ref=e222]: Explore now
+                - generic [ref=e223]:
+                  - generic [ref=e229]:
+                    - generic [ref=e230]:
+                      - heading "Meet the latest Microsoft AI models" [level=3] [ref=e235]
+                      - generic [ref=e237]: Efficient models tuned for real work, built to help you get more from every AI token.
+                    - generic [ref=e240]:
+                      - link "Read the blog about the latest Microsoft AI models and updates" [ref=e241] [cursor=pointer]:
+                        - /url: https://go.microsoft.com/fwlink/?LinkId=2387434&clcid=0x409
+                        - generic [aria-hidden] [ref=e243]: 
+                        - generic [ref=e244]: Read the blog
+                      - link "Explore Microsoft AI" [ref=e245] [cursor=pointer]:
+                        - /url: https://go.microsoft.com/fwlink/?LinkId=2257938&clcid=0x409
+                        - generic [aria-hidden] [ref=e247]: 
+                  - generic [ref=e254]:
+                    - generic [ref=e256]:
+                      - heading "Continuous improvement comes to Microsoft Foundry" [level=3] [ref=e260]
+                      - generic [ref=e262]: Choose models and harnesses, connect business context, improve continuously, and scale securely.
+                    - generic [ref=e264]:
+                      - 'link "Read the blog ⁠: Microsoft Azure Blog" [ref=e265] [cursor=pointer]':
+                        - /url: https://go.microsoft.com/fwlink/?LinkId=2388111&clcid=0x409
+                        - generic [aria-hidden] [ref=e267]: 
+                        - generic [ref=e268]: Read the blog
+                      - 'link "Explore the product ⁠: Microsoft Foundry" [ref=e269] [cursor=pointer]':
+                        - /url: https://go.microsoft.com/fwlink/?LinkId=2386178&clcid=0x409
+                        - generic [aria-hidden] [ref=e271]: 
+                        - generic [ref=e272]: Explore the product
+                  - generic [ref=e278]:
+                    - generic [ref=e280]:
+                      - 'heading "Azure Catalyst: Agentic modernization and new AI infrastructure innovation" [level=3] [ref=e284]'
+                      - generic [ref=e286]: Modernize with agents, and run AI at scale, wherever your business operates.
+                    - generic [ref=e288]:
+                      - link "Read the blog about Microsoft Azure" [ref=e289] [cursor=pointer]:
+                        - /url: https://go.microsoft.com/fwlink/?LinkId=2387730&clcid=0x409
+                        - generic [aria-hidden] [ref=e291]: 
+                        - generic [ref=e292]: Read the blog
+                      - 'link "Explore the product ⁠: Catalyst" [ref=e293] [cursor=pointer]':
+                        - /url: https://azure.microsoft.com/en-us/products/catalyst
+                        - generic [aria-hidden] [ref=e295]: 
+                        - generic [ref=e296]: Explore the product
+            - generic: 
+            - generic: 
+            - generic: 
+            - generic: 
+            - generic: 
+            - generic [ref=e300]:
+              - generic [ref=e306]:
+                - generic [ref=e307]: SOLUTIONS
+                - heading "Find solutions for putting your ideas into action" [level=2] [ref=e310]
+              - generic [ref=e312]:
+                - generic [ref=e314]:
+                  - generic [ref=e316]:
+                    - tablist [ref=e319]:
+                      - tab "Featured Solutions" [selected] [ref=e320] [cursor=pointer]
+                      - tab "Modernization" [ref=e321] [cursor=pointer]
+                      - tab "Data transformation" [ref=e322] [cursor=pointer]
+                      - tab "App development" [ref=e323] [cursor=pointer]
+                      - tab "AI" [ref=e324] [cursor=pointer]
+                    - text:  
+                  - generic [ref=e327]:
+                    - tabpanel [ref=e328]:
+                      - list [ref=e333]:
+                        - listitem [ref=e334]:
+                          - generic [ref=e336]:
+                            - button [expanded] [ref=e338] [cursor=pointer]:
+                              - text: 
+                              - heading "Azure AI apps and agents" [level=3] [ref=e339]
+                            - generic [ref=e344]:
+                              - generic [ref=e345]: Build intelligent apps at enterprise scale with the Azure AI portfolio.
+                              - generic [ref=e346]:
+                                - link "Explore Azure AI solutions with Azure AI apps and agents" [ref=e348] [cursor=pointer]:
+                                  - /url: https://azure.microsoft.com/en-us/solutions/ai/
+                                  - generic [ref=e349]: Explore Azure AI solutions
+                                - generic [ref=e351]:
+                                  - img "Person presenting documents during a group discussion."
+                        - listitem [ref=e353]:
+                          - button [ref=e356] [cursor=pointer]:
+                            - text: 
+                            - heading "Azure cloud migration and modernization center" [level=3] [ref=e357]
+                        - listitem [ref=e360]:
+                          - button [ref=e363] [cursor=pointer]:
+                            - text: 
+                            - heading "Data platform for AI" [level=3] [ref=e364]
+                        - listitem [ref=e368]:
+                          - generic [ref=e369]:
+                            - button [ref=e371] [cursor=pointer]:
+                              - text: 
+                              - heading "Cloud databases" [level=3] [ref=e372]
+                            - text: 
+                        - listitem [ref=e376]:
+                          - button [ref=e379] [cursor=pointer]:
+                            - text: 
+                            - heading "Azure AI infrastructure" [level=3] [ref=e380]
+                        - listitem [ref=e383]:
+                          - button [ref=e386] [cursor=pointer]:
+                            - text: 
+                            - heading "Application and data modernization" [level=3] [ref=e387]
+                    - text:               
+                    - link "Back to tabs solution section" [ref=e391] [cursor=pointer]:
+                      - /url: "#pill-bar-solutions_tab0-tab"
+                      - text: Back to tabs
+                - link "View all solutions (40 plus) of Azure Cloud" [ref=e393] [cursor=pointer]:
+                  - /url: https://azure.microsoft.com/en-us/solutions/
+                  - generic [aria-hidden] [ref=e395]: 
+                  - generic [ref=e396]: View all solutions (40+)
+            - generic [ref=e400]:
+              - generic [ref=e406]:
+                - generic [ref=e407]: Products and Services
+                - heading "Explore tools for bringing your vision to life" [level=2] [ref=e410]
+              - generic [ref=e412]:
+                - generic [ref=e414]:
+                  - generic [ref=e416]:
+                    - tablist [ref=e419]:
+                      - tab "Featured" [selected] [ref=e420] [cursor=pointer]
+                      - tab "AI + machine learning" [ref=e421] [cursor=pointer]
+                      - tab "App development" [ref=e422] [cursor=pointer]
+                      - tab "Compute" [ref=e423] [cursor=pointer]
+                      - tab "Databases + analytics" [ref=e424] [cursor=pointer]
+                      - tab "Hybrid + multicloud" [ref=e425] [cursor=pointer]
+                    - text:  
+                  - generic [ref=e428]:
+                    - tabpanel [ref=e429]:
+                      - generic [ref=e431]:
+                        - generic [ref=e438]:
+                          - heading "Azure HorizonDB" [level=3] [ref=e443]
+                          - generic [ref=e444]:
+                            - generic [ref=e445]: Now generally available. Build and scale mission-critical applications on a new PostgreSQL cloud database service.
+                            - link "Explore the product - Azure Horizon DB" [ref=e449] [cursor=pointer]:
+                              - /url: https://azure.microsoft.com/en-us/products/horizondb
+                              - generic [ref=e450]: Explore the product
+                        - generic [ref=e452]:
+                          - generic [ref=e455]:
+                            - generic [ref=e460]:
+                              - heading "Microsoft Fabric" [level=4] [ref=e464]
+                              - generic [ref=e466]: Unify your teams and data to accelerate AI innovation with a complete data platform.
+                            - link "Explore the product- Microsoft Fabric's data analytics and integration features." [ref=e469] [cursor=pointer]:
+                              - /url: https://go.microsoft.com/fwlink/?LinkId=2371300&clcid=0x409
+                              - generic [ref=e470]: Explore the product
+                          - generic [ref=e473]:
+                            - generic [ref=e478]:
+                              - heading "Microsoft IQ" [level=4] [ref=e482]
+                              - generic [ref=e484]: Connect agents securely to your systems, data, and workflows so they reason and act with your business context.
+                            - 'link "Explore the product: Microsoft IQ Unified Enterprise Intelligence for AI" [ref=e487] [cursor=pointer]':
+                              - /url: https://go.microsoft.com/fwlink/?LinkId=2371301&clcid=0x409
+                              - generic [ref=e488]: Explore the product
+                          - generic [ref=e491]:
+                            - generic [ref=e496]:
+                              - heading "Microsoft AI" [level=4] [ref=e500]
+                              - generic [ref=e502]: Discover how trusted Microsoft AI, grounded in your data, accelerates growth, innovation, and meaningful outcomes.
+                            - link "Explore now - Microsoft AI - Business Solutions and Tools" [ref=e505] [cursor=pointer]:
+                              - /url: https://go.microsoft.com/fwlink/?LinkId=2257938&clcid=0x409
+                              - generic [ref=e506]: Explore now
+                          - generic [ref=e509]:
+                            - generic [ref=e514]:
+                              - heading "Azure Kubernetes Service (AKS)" [level=4] [ref=e518]
+                              - generic [ref=e520]: Build and scale apps with managed Kubernetes.
+                            - link "Explore the product - Azure Kubernetes Service features, benefits, and container management solutions." [ref=e523] [cursor=pointer]:
+                              - /url: https://azure.microsoft.com/en-us/products/kubernetes-service/
+                              - generic [ref=e524]: Explore the product
+                          - generic [ref=e527]:
+                            - generic [ref=e532]:
+                              - heading "GitHub Copilot" [level=4] [ref=e536]
+                              - generic [ref=e538]: Increase software development velocity and inspire continuous innovation.
+                            - link "Explore the product - GitHub Copilot, an AI-powered coding assistant by Microsoft Azure." [ref=e541] [cursor=pointer]:
+                              - /url: https://azure.microsoft.com/en-us/products/github/Copilot
+                              - generic [ref=e542]: Explore the product
+                          - generic [ref=e545]:
+                            - generic [ref=e550]:
+                              - heading "Microsoft Foundry" [level=4] [ref=e554]
+                              - generic [ref=e556]: Build, evaluate, and deploy generative AI solutions and custom agents.
+                            - link "Explore the product - Microsoft Foundry" [ref=e559] [cursor=pointer]:
+                              - /url: https://azure.microsoft.com/en-us/products/ai-foundry
+                              - generic [ref=e560]: Explore the product
+                    - link "Back to tabs Products and services section" [ref=e561] [cursor=pointer]:
+                      - /url: "#pill-bar-products_tab0-tab"
+                      - text: Back to tabs
+                - link "See all products (200+) of Azure cloud services" [ref=e563] [cursor=pointer]:
+                  - /url: https://azure.microsoft.com/en-us/products/
+                  - generic [aria-hidden] [ref=e565]: 
+                  - generic [ref=e566]: See all products (200+)
+            - generic [ref=e573]:
+              - generic [ref=e578]:
+                - generic [ref=e579]: RESOURCES BY ROLE
+                - heading "Transform the way you work" [level=2] [ref=e582]
+              - generic [ref=e587]:
+                - generic [ref=e588]:
+                  - tablist [ref=e592]:
+                    - tab "IT professionals" [selected] [ref=e593] [cursor=pointer]
+                    - tab "Developers" [ref=e602] [cursor=pointer]
+                    - tab "Data analysts" [ref=e611] [cursor=pointer]
+                    - tab "Business leaders" [ref=e620] [cursor=pointer]
+                    - tab "Startups" [ref=e629] [cursor=pointer]
+                    - tab "Students" [ref=e638] [cursor=pointer]
+                  - text:  
+                - generic [ref=e647]:
+                  - tabpanel [ref=e648]:
+                    - generic [ref=e650]:
+                      - generic [ref=e652]:
+                        - generic [ref=e653]: Optimize your infrastructure with popular Azure solutions and services.
+                        - link "Explore migration solutions - Learn more about Azure solutions for migration, innovation, and digital transformation strategies." [ref=e657] [cursor=pointer]:
+                          - /url: https://azure.microsoft.com/en-us/solutions/migrate-to-innovate
+                          - generic [aria-hidden] [ref=e659]: 
+                          - generic [ref=e660]: Explore migration solutions
+                      - img "A woman looking at a laptop screen." [ref=e663]
+                  - text:     
+                  - link "Back to tabs Resources by role section" [ref=e664] [cursor=pointer]:
+                    - /url: "#tabs-resourcesbyrole_tab0-tab"
+                    - text: Back to tabs
+            - generic [ref=e674]:
+              - heading "Global infrastructure designed to support the world’s most advanced AI" [level=2] [ref=e677]
+              - generic [ref=e678]: From datacenters to silicon, Azure delivers infrastructure at global scale with more regions than any other cloud provider. Our silicon to systems approach, optimizing every layer of the infrastructure, allows Azure to deliver performance and efficiency to meet your need.
+              - generic [ref=e680]:
+                - 'link "Explore the globe: Azure global infrastructure" [ref=e681] [cursor=pointer]':
+                  - /url: https://azure.microsoft.com/en-us/explore/global-infrastructure
+                  - generic [ref=e682]: Explore the globe
+                - 'link "Discover our purpose-built infrastructure: Explore Azure infrastructure from silicon to systems." [ref=e683] [cursor=pointer]':
+                  - /url: https://azure.microsoft.com/en-us/explore/global-infrastructure/silicon-systems
+                  - generic [ref=e684]: Discover our purpose-built infrastructure
+            - generic [ref=e688]:
+              - generic [ref=e691]:
+                - generic [ref=e694]:
+                  - generic [ref=e695]: Customer Stories
+                  - heading "See how customers are innovating with Azure" [level=2] [ref=e698]
+                - link "View all stories about Microsoft Azure customer success and solutions across industries." [ref=e702] [cursor=pointer]:
+                  - /url: https://go.microsoft.com/fwlink/?LinkId=2387442&clcid=0x409
+                  - generic [ref=e703]: View all stories
+              - region "Customer Stories section" [ref=e708]:
+                - generic [ref=e709]: previous
+                - generic [ref=e710]:
+                  - text: 
+                  - list [ref=e711]:
+                    - listitem [ref=e712]:
+                      - button "Slide 1 Replit brings AI-native software creation further into the enterprise current slide" [ref=e713] [cursor=pointer]:
+                        - img "Replit" [ref=e718]
+                        - generic [ref=e719]: Slide 1
+                    - listitem [ref=e720]:
+                      - button "Slide 2 Rockwell Automation cuts factory defects 35% as AI spreads across its workforce" [ref=e721] [cursor=pointer]:
+                        - img "Rockwell Automation" [ref=e726]
+                        - generic [ref=e727]: Slide 1
+                    - listitem [ref=e728]:
+                      - button "Slide 3 Columbia Sportswear modernizes its operations and resolves production issues faster" [ref=e729] [cursor=pointer]:
+                        - img "Columbia Sportswear" [ref=e734]
+                        - generic [ref=e735]: Slide 1
+                  - text: 
+                - generic [ref=e738]:
+                  - group "Slide 1 of 6" [ref=e739]:
+                    - generic [ref=e745]:
+                      - generic [ref=e746]:
+                        - img "Replit" [ref=e750]
+                        - generic [ref=e751]:
+                          - heading "Replit brings AI-native software creation further into the enterprise" [level=4] [ref=e752]
+                          - paragraph [ref=e753]: Replit advances AI-native software creation with Microsoft to enable self-driving enterprises, where people direct and oversee execution by AI agents.
+                      - generic [ref=e754]:
+                        - generic [ref=e755]:
+                          - text: Products
+                          - list [ref=e757]:
+                            - listitem [ref=e758]:
+                              - img "Azure" [ref=e762]
+                              - link "Azure" [ref=e764] [cursor=pointer]:
+                                - /url: https://go.microsoft.com/fwlink/?linkid=2289004
+                            - listitem [ref=e765]:
+                              - img "Microsoft Foundry" [ref=e769]
+                              - link "Microsoft Foundry" [ref=e771] [cursor=pointer]:
+                                - /url: https://go.microsoft.com/fwlink/?linkid=2288830
+                            - listitem [ref=e772]:
+                              - img "Microsoft Fabric" [ref=e776]
+                              - link "Microsoft Fabric" [ref=e778] [cursor=pointer]:
+                                - /url: https://go.microsoft.com/fwlink/?linkid=2288579
+                        - link "Read the story Replit brings AI-native software creation further into the enterprise" [ref=e781] [cursor=pointer]:
+                          - /url: https://www.microsoft.com/en/customers/story/27688-replit-azure
+                          - generic [ref=e782]: Read the story
+                  - group [aria-hidden] [ref=e783]:
+                    - generic [ref=e789]:
+                      - generic [ref=e795]:
+                        - heading [level=4] [ref=e796]: Rockwell Automation cuts factory defects 35% as AI spreads across its workforce
+                        - paragraph [ref=e797]: Rockwell Automation proves AI on its own plant floors and gives employees across the company the tools to build their own AI solutions.
+                      - generic [ref=e798]:
+                        - generic [ref=e799]:
+                          - text: Products
+                          - list [ref=e801]:
+                            - listitem [ref=e802]:
+                              - link [ref=e808] [cursor=pointer]:
+                                - /url: https://go.microsoft.com/fwlink/?linkid=2289004
+                                - text: Azure
+                            - listitem [ref=e809]:
+                              - link [ref=e815] [cursor=pointer]:
+                                - /url: https://go.microsoft.com/fwlink/?linkid=2369118
+                                - text: Foundry IQ
+                            - listitem [ref=e816]:
+                              - link [ref=e822] [cursor=pointer]:
+                                - /url: https://go.microsoft.com/fwlink/?linkid=2288830
+                                - text: Microsoft Foundry
+                        - link [ref=e825] [cursor=pointer]:
+                          - /url: https://www.microsoft.com/en/customers/story/27644-rockwell-automation-azure
+                          - generic [ref=e826]: Read the story
+                  - group [aria-hidden] [ref=e827]:
+                    - generic [ref=e833]:
+                      - generic [ref=e839]:
+                        - heading [level=4] [ref=e840]: Columbia Sportswear modernizes its operations and resolves production issues faster
+                        - paragraph [ref=e841]: Columbia Sportswear uses AI and agents across the software lifecycle to turn more good ideas into reality.
+                      - generic [ref=e842]:
+                        - generic [ref=e843]:
+                          - text: Products
+                          - list [ref=e845]:
+                            - listitem [ref=e846]:
+                              - link [ref=e852] [cursor=pointer]:
+                                - /url: https://go.microsoft.com/fwlink/?linkid=2288905
+                                - text: GitHub Copilot
+                            - listitem [ref=e853]:
+                              - link [ref=e859] [cursor=pointer]:
+                                - /url: https://go.microsoft.com/fwlink/?linkid=2289004
+                                - text: Azure
+                            - listitem [ref=e860]:
+                              - link [ref=e866] [cursor=pointer]:
+                                - /url: https://go.microsoft.com/fwlink/?linkid=2288830
+                                - text: Microsoft Foundry
+                        - link [ref=e869] [cursor=pointer]:
+                          - /url: https://www.microsoft.com/en/customers/story/27690-columbia-sportswear-github-copilot
+                          - generic [ref=e870]: Read the story
+                - link "Back to Customer Stories section" [ref=e871] [cursor=pointer]:
+                  - /url: javascript:void(0);
+            - generic [ref=e875]:
+              - heading "Take the next step" [level=2] [ref=e884]
+              - generic [ref=e891]:
+                - generic [ref=e897]:
+                  - img "A man holding a cup and using a laptop." [ref=e901]
+                  - generic [ref=e902]:
+                    - generic [ref=e903]:
+                      - heading "Choose the Azure account that’s right for you" [level=3] [ref=e908]
+                      - generic [ref=e909]: Pay as you go or try Azure for free for up to 30 days.
+                    - link "Get started with Azure - Try Azure for free of Build in the cloud with an Azure free account" [ref=e913] [cursor=pointer]:
+                      - /url: https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account
+                      - generic [ref=e914]: Get started with Azure
+                - generic [ref=e915]:
+                  - generic [ref=e917]:
+                    - generic [ref=e919]:
+                      - generic:
+                        - img "A man wearing glasses looking at a computer."
+                    - generic [ref=e920]:
+                      - generic [ref=e921]:
+                        - heading "Connect with a sales specialist" [level=3] [ref=e926]
+                        - generic [ref=e928]: Chat with or call a sales specialist for personalized guidance.
+                      - link "Get in Touch with azure sales" [ref=e932] [cursor=pointer]:
+                        - /url: https://azure.microsoft.com/en-us/contact/
+                        - generic [aria-hidden] [ref=e934]: 
+                        - generic [ref=e935]: Get in touch
+                  - generic [ref=e937]:
+                    - generic [ref=e939]:
+                      - generic:
+                        - img "A man and woman looking at a laptop."
+                    - generic [ref=e940]:
+                      - generic [ref=e941]:
+                        - heading "New to Azure? Learn at your own pace." [level=3] [ref=e946]
+                        - generic [ref=e948]: Learn cloud computing basics with self-paced modules on Microsoft Learn.
+                      - 'link "Get Started with Microsoft Azure Fundamentals: Describe cloud concepts" [ref=e952] [cursor=pointer]':
+                        - /url: https://go.microsoft.com/fwlink/?linkid=2300282&clcid=0x409
+                        - generic [aria-hidden] [ref=e954]: 
+                        - generic [ref=e955]: Get started
+            - generic: 
+            - generic: 
+            - generic: 
+            - generic: 
+            - generic: 
+        - generic [ref=e975]:
+          - link "Explore Azure Portal - Build, deploy, and optimize resources centrally for your Azure account from cloud to edge with an intelligent and intuitive portal for fast and efficient operations." [ref=e978] [cursor=pointer]:
+            - /url: https://azure.microsoft.com/get-started/azure-portal
+            - text: Explore Azure Portal
+          - region "Social media to follow" [ref=e980]:
+            - list [ref=e981]:
+              - listitem [ref=e982]:
+                - link "follow Microsoft Azure on twitter" [ref=e983] [cursor=pointer]:
+                  - /url: https://go.microsoft.com/fwlink/?linkid=2275431
+                  - img "X" [ref=e984]
+              - listitem [ref=e985]:
+                - link "follow Microsoft Azure on Instagram" [ref=e986] [cursor=pointer]:
+                  - /url: https://go.microsoft.com/fwlink/?linkid=2301856
+                  - img "Instagram" [ref=e987]
+              - listitem [ref=e988]:
+                - link "follow Microsoft Azure on LinkedIn" [ref=e989] [cursor=pointer]:
+                  - /url: https://go.microsoft.com/fwlink/?linkid=2268687
+                  - img "LinkedIn" [ref=e990]
+              - listitem [ref=e991]:
+                - link "follow Microsoft Azure on YouTube" [ref=e992] [cursor=pointer]:
+                  - /url: https://go.microsoft.com/fwlink/?linkid=2239941
+                  - img "YouTube" [ref=e993]
+    - contentinfo [ref=e996]:
+      - navigation "Footer Resource links" [ref=e998]:
+        - generic [ref=e999]:
+          - generic [ref=e1000]:
+            - heading "Explore Azure" [level=2] [ref=e1001]
+            - list [ref=e1002]:
+              - listitem [ref=e1003]:
+                - link "What is Azure?" [ref=e1004] [cursor=pointer]:
+                  - /url: https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-azure/
+              - listitem [ref=e1005]:
+                - link "Get started with Azure" [ref=e1006] [cursor=pointer]:
+                  - /url: https://azure.microsoft.com/en-us/get-started/
+              - listitem [ref=e1007]:
+                - link "Global infrastructure" [ref=e1008] [cursor=pointer]:
+                  - /url: https://azure.microsoft.com/en-us/explore/global-infrastructure/
+              - listitem [ref=e1009]:
+                - link "Datacenter regions" [ref=e1010] [cursor=pointer]:
+                  - /url: https://azure.microsoft.com/en-us/explore/global-infrastructure/geographies/
+              - listitem [ref=e1011]:
+                - link "Trust your cloud" [ref=e1012] [cursor=pointer]:
+                  - /url: https://azure.microsoft.com/en-us/explore/trusted-cloud/
+              - listitem [ref=e1013]:
+                - link "Azure Essentials" [ref=e1014] [cursor=pointer]:
+                  - /url: https://azure.microsoft.com/en-us/solutions/azure-essentials
+              - listitem [ref=e1015]:
+                - link "Customer stories" [ref=e1016] [cursor=pointer]:
+                  - /url: https://www.microsoft.com/en-us/customers/search?filters=product%3Aazure
+          - generic [ref=e1017]:
+            - heading "Products and pricing" [level=2] [ref=e1018]
+            - list [ref=e1019]:
+              - listitem [ref=e1020]:
+                - link "Products" [ref=e1021] [cursor=pointer]:
+                  - /url: https://azure.microsoft.com/en-us/products/
+              - listitem [ref=e1022]:
+                - link "Azure pricing" [ref=e1023] [cursor=pointer]:
+                  - /url: https://azure.microsoft.com/en-us/pricing/
+              - listitem [ref=e1024]:
+                - link "Free Azure services" [ref=e1025] [cursor=pointer]:
+                  - /url: https://azure.microsoft.com/en-us/pricing/free-services/
+              - listitem [ref=e1026]:
+                - link "Flexible purchase options" [ref=e1027] [cursor=pointer]:
+                  - /url: https://azure.microsoft.com/en-us/pricing/purchase-options/
+              - listitem [ref=e1028]:
+                - link "FinOps on Azure" [ref=e1029] [cursor=pointer]:
+                  - /url: https://azure.microsoft.com/en-us/solutions/finops/
+              - listitem [ref=e1030]:
+                - link "Maximize ROI from AI" [ref=e1031] [cursor=pointer]:
+                  - /url: https://azure.microsoft.com/en-us/solutions/maximize-roi-from-ai
+          - generic [ref=e1032]:
+            - heading "Solutions and support" [level=2] [ref=e1033]
+            - list [ref=e1034]:
+              - listitem [ref=e1035]:
+                - link "Solutions" [ref=e1036] [cursor=pointer]:
+                  - /url: https://azure.microsoft.com/en-us/solutions/
+              - listitem [ref=e1037]:
+                - link "Resources for accelerating growth" [ref=e1038] [cursor=pointer]:
+                  - /url: https://azure.microsoft.com/en-us/solutions/turn-your-vision-into-impact-with-azure/
+              - listitem [ref=e1039]:
+                - link "Solution architectures" [ref=e1040] [cursor=pointer]:
+                  - /url: https://learn.microsoft.com/azure/architecture/browse/
+              - listitem [ref=e1041]:
+                - link "Support" [ref=e1042] [cursor=pointer]:
+                  - /url: https://azure.microsoft.com/en-us/support/
+              - listitem [ref=e1043]:
+                - link "Azure demo and live Q&A" [ref=e1044] [cursor=pointer]:
+                  - /url: https://azure.microsoft.com/en-us/get-started/welcome-to-azure/
+        - generic [ref=e1045]:
+          - generic [ref=e1046]:
+            - heading "Partners" [level=2] [ref=e1047]
+            - list [ref=e1048]:
+              - listitem [ref=e1049]:
+                - link "Software Development Companies" [ref=e1050] [cursor=pointer]:
+                  - /url: https://www.microsoft.com/en-us/software-development-companies
+              - listitem [ref=e1051]:
+                - link "Microsoft Marketplace" [ref=e1052] [cursor=pointer]:
+                  - /url: https://marketplace.microsoft.com/en-us/
+              - listitem [ref=e1053]:
+                - link "Find a partner" [ref=e1054] [cursor=pointer]:
+                  - /url: https://azure.microsoft.com/en-us/partners/
+          - generic [ref=e1055]:
+            - heading "Resources" [level=2] [ref=e1056]
+            - list [ref=e1057]:
+              - listitem [ref=e1058]:
+                - link "Documentation" [ref=e1059] [cursor=pointer]:
+                  - /url: https://learn.microsoft.com/en-us/azure/
+              - listitem [ref=e1060]:
+                - link "Blog" [ref=e1061] [cursor=pointer]:
+                  - /url: https://azure.microsoft.com/en-us/blog/
+              - listitem [ref=e1062]:
+                - link "Developer resources" [ref=e1063] [cursor=pointer]:
+                  - /url: https://azure.microsoft.com/en-us/resources/developers/
+              - listitem [ref=e1064]:
+                - link "Students" [ref=e1065] [cursor=pointer]:
+                  - /url: https://azure.microsoft.com/en-us/resources/students/
+              - listitem [ref=e1066]:
+                - link "Events and Webinars" [ref=e1067] [cursor=pointer]:
+                  - /url: https://azure.microsoft.com/en-us/resources/events/
+              - listitem [ref=e1068]:
+                - link "Analyst reports, white papers, and e-books" [ref=e1069] [cursor=pointer]:
+                  - /url: https://azure.microsoft.com/en-us/resources/research/
+              - listitem [ref=e1070]:
+                - link "Videos" [ref=e1071] [cursor=pointer]:
+                  - /url: https://azure.microsoft.com/en-us/resources/videos
+          - generic [ref=e1072]:
+            - heading "Cloud computing" [level=2] [ref=e1073]
+            - list [ref=e1074]:
+              - listitem [ref=e1075]:
+                - link "What is cloud computing?" [ref=e1076] [cursor=pointer]:
+                  - /url: https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-cloud-computing/
+              - listitem [ref=e1077]:
+                - link "What is multicloud?" [ref=e1078] [cursor=pointer]:
+                  - /url: https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-multi-cloud
+              - listitem [ref=e1079]:
+                - link "What is machine learning?" [ref=e1080] [cursor=pointer]:
+                  - /url: https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-machine-learning-platform
+              - listitem [ref=e1081]:
+                - link "What is deep learning?" [ref=e1082] [cursor=pointer]:
+                  - /url: https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-deep-learning
+              - listitem [ref=e1083]:
+                - link "What is AIaaS?" [ref=e1084] [cursor=pointer]:
+                  - /url: https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-aiaas
+              - listitem [ref=e1085]:
+                - link "What are LLMs?" [ref=e1086] [cursor=pointer]:
+                  - /url: https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-are-large-language-models-llms
+              - listitem [ref=e1087]:
+                - link "What is a container?" [ref=e1088] [cursor=pointer]:
+                  - /url: https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-a-container
+              - listitem [ref=e1089]:
+                - link "What is RAG?" [ref=e1090] [cursor=pointer]:
+                  - /url: https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-retrieval-augmented-generation-rag
+      - generic [ref=e1091]:
+        - generic [ref=e1092]:
+          - generic [ref=e1093]:
+            - generic [ref=e1094]: 
+            - link "Content Language Selector. Currently set to English (United States)" [ref=e1096] [cursor=pointer]:
+              - /url: https://azure.microsoft.com/en-us/locale
+              - text: English (United States)
+          - link "Your Privacy Choices Opt-Out Icon Your Privacy Choices" [ref=e1098] [cursor=pointer]:
+            - /url: https://aka.ms/yourcaliforniaprivacychoices
+            - img "Your Privacy Choices Opt-Out Icon" [ref=e1099]
+            - generic [ref=e1104]: Your Privacy Choices
+          - link "Consumer Health Privacy" [ref=e1105] [cursor=pointer]:
+            - /url: https://go.microsoft.com/fwlink/?linkid=2259814
+        - navigation "Microsoft corporate links" [ref=e1107]:
+          - list [ref=e1108]:
+            - listitem [ref=e1109]:
+              - link "Sitemap" [ref=e1110] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/sitemap1.aspx
+            - listitem [ref=e1111]:
+              - link "Contact Microsoft" [ref=e1112] [cursor=pointer]:
+                - /url: https://support.microsoft.com/contactus
+            - listitem [ref=e1113]:
+              - link "Privacy" [ref=e1114] [cursor=pointer]:
+                - /url: https://go.microsoft.com/fwlink/?LinkId=521839
+            - listitem [ref=e1115]:
+              - link "Terms of use" [ref=e1116] [cursor=pointer]:
+                - /url: https://go.microsoft.com/fwlink/?LinkID=206977
+            - listitem [ref=e1117]:
+              - link "Trademarks" [ref=e1118] [cursor=pointer]:
+                - /url: https://go.microsoft.com/fwlink/?linkid=2196228
+            - listitem [ref=e1119]:
+              - link "Safety & eco" [ref=e1120] [cursor=pointer]:
+                - /url: https://go.microsoft.com/fwlink/?linkid=2196227
+            - listitem [ref=e1121]:
+              - link "Recycling" [ref=e1122] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/legal/compliance/recycling
+            - listitem [ref=e1123]:
+              - link "About our ads" [ref=e1124] [cursor=pointer]:
+                - /url: https://choice.microsoft.com
+            - listitem [ref=e1125]: © Microsoft 2026
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - button "Open Ask Microsoft web assistant" [ref=e1126] [cursor=pointer]:
+              - generic [ref=e1132]: Ask Microsoft
+              - button "Chat dialog Collapsed. Click to expand Ask Microsoft chat dialog." [ref=e1134]
+            - dialog "Web Assistant":
+              - generic: Ask questions or make requests to the web AI assistant. Use the text input at the bottom to send messages.

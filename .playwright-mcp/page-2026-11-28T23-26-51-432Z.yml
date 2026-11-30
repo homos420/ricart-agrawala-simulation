@@ -1,0 +1,186 @@
+- generic [ref=f7e1]:
+  - generic [ref=f7e2]:
+    - button "Skip to main content"
+    - banner "Microsoft Azure" [ref=f7e3]:
+      - button "Show Microsoft Cloud menu" [ref=f7e5] [cursor=pointer]
+      - button "Show portal menu" [ref=f7e8] [cursor=pointer]
+      - heading [level=1] [ref=f7e11]:
+        - link "Microsoft Azure" [ref=f7e12] [cursor=pointer]:
+          - /url: "#home"
+      - search [ref=f7e15]:
+        - generic [ref=f7e17]:
+          - combobox "Search resources, services, and docs (G+/)" [ref=f7e21]
+          - generic:
+            - button "clear":
+              - img [aria-hidden] [ref=f7e22] [cursor=pointer]
+      - button "Copilot" [ref=f7e24] [cursor=pointer]
+      - generic [ref=f7e28]:
+        - button "Cloud Shell" [ref=f7e29] [cursor=pointer]
+        - button "Notifications" [ref=f7e33] [cursor=pointer]
+        - button "Settings" [ref=f7e36] [cursor=pointer]
+        - button "Support + Troubleshooting" [ref=f7e40] [cursor=pointer]
+        - button "Feedback" [ref=f7e43] [cursor=pointer]
+      - button "Account menu Currently signed in as chaabani.sidahmed1@gmail.com, under Default Directory (chaabanisidahmed1gmail.onmicrosoft.com) tenant" [ref=f7e47] [cursor=pointer]:
+        - 'generic "Name: Sidahmed Chaabani Email: chaabani.sidahmed1@gmail.com Directory: Default Directory (56f7125a-bf58-49b6-a288-cd21873a8de0) Domain: chaabanisidahmed1gmail.onmicrosoft.com Your sign in used multifactor authentication." [ref=f7e48]':
+          - generic [ref=f7e49]:
+            - generic [ref=f7e50]: chaabani.sidahmed1@gmail.com
+            - generic [ref=f7e51]: Default Directory (chaabanisidahmed1gmail.onmicrosoft.com)
+    - main [ref=f7e59]:
+      - generic [ref=f7e290]:
+        - navigation "Navigation history" [ref=f7e293]:
+          - navigation "breadcrumb" [ref=f7e296]:
+            - list [ref=f7e297]:
+              - listitem [ref=f7e298]:
+                - link "Home" [ref=f7e299] [cursor=pointer]:
+                  - /url: "#home"
+              - listitem [ref=f7e520]:
+                - link "Compute infrastructure" [ref=f7e521] [cursor=pointer]:
+                  - /url: "#view/Microsoft_Azure_ComputeHub/ComputeHubMenuBlade/~/overview"
+        - generic [ref=f7e301]:
+          - region "Compute infrastructure | Virtual machines Microsoft | Default Directory (chaabanisidahmed1gmail.onmicrosoft.com)" [ref=f7e522]:
+            - generic "Compute infrastructure | Virtual machines Microsoft | Default Directory (chaabanisidahmed1gmail.onmicrosoft.com)" [ref=f7e523]:
+              - generic [ref=f7e307]:
+                - generic [ref=f7e308]:
+                  - heading "Compute infrastructure | Virtual machines" [level=2] [ref=f7e527]
+                  - generic [ref=f7e310]:
+                    - button "More content actions" [ref=f7e317] [cursor=pointer]
+                    - group "Chat suggestions from Copilot" [ref=f7e531]:
+                      - button "Chat suggestions from Copilot" [expanded] [ref=f7e533]
+                      - button "Loading prompts..." [ref=f7e538]:
+                        - progressbar [ref=f7e539]
+                    - button "Close content 'Compute infrastructure | Virtual machines'" [ref=f7e541] [cursor=pointer]
+                - generic [ref=f7e328]: Microsoft | Default Directory (chaabanisidahmed1gmail.onmicrosoft.com)
+            - generic [ref=f7e330]:
+              - generic [ref=f7e333]:
+                - generic [ref=f7e340]:
+                  - generic [ref=f7e341]:
+                    - generic "Search box" [ref=f7e346]:
+                      - searchbox "Search box" [active] [ref=f7e351]
+                    - button "Expand all headers" [ref=f7e352]
+                  - list "Compute infrastructure" [ref=f7e357]:
+                    - listitem "Quick Access" [ref=f7e358]:
+                      - list "List of items for Quick Access group" [ref=f7e359]:
+                        - listitem [ref=f7e360]:
+                          - link "Overview" [ref=f7e361] [cursor=pointer]:
+                            - /url: "#view/Microsoft_Azure_ComputeHub/ComputeHubMenuBlade/~/overview"
+                        - listitem [ref=f7e366]:
+                          - link "All resources" [ref=f7e367] [cursor=pointer]:
+                            - /url: "#view/Microsoft_Azure_ComputeHub/ComputeHubMenuBlade/~/allresources"
+                    - listitem "Infrastructure" [ref=f7e372]:
+                      - button "Toggle Infrastructure" [expanded] [ref=f7e373] [cursor=pointer]:
+                        - generic [ref=f7e377]: Infrastructure
+                      - list "List of items for Infrastructure group" [ref=f7e378]:
+                        - listitem [ref=f7e379]:
+                          - link "Virtual machines Add Virtual machines to Favorites" [ref=f7e380] [cursor=pointer]:
+                            - /url: "#view/Microsoft_Azure_ComputeHub/ComputeHubMenuBlade/~/virtualMachinesTab"
+                            - generic [ref=f7e384]: Virtual machines
+                            - button "Add Virtual machines to Favorites" [ref=f7e385]
+                        - listitem [ref=f7e388]:
+                          - link "Virtual Machine Scale Set (VMSS) Add Virtual Machine Scale Set (VMSS) to Favorites" [ref=f7e389] [cursor=pointer]:
+                            - /url: "#view/Microsoft_Azure_ComputeHub/ComputeHubMenuBlade/~/virtualMachineScaleSetsTab"
+                            - generic [ref=f7e393]: Virtual Machine Scale Set (VMSS)
+                            - button "Add Virtual Machine Scale Set (VMSS) to Favorites" [ref=f7e394]
+                        - listitem [ref=f7e397]:
+                          - link "Compute Fleet Add Compute Fleet to Favorites" [ref=f7e398] [cursor=pointer]:
+                            - /url: "#view/Microsoft_Azure_ComputeHub/ComputeHubMenuBlade/~/ComputeFleetTab"
+                            - generic [ref=f7e402]: Compute Fleet
+                            - button "Add Compute Fleet to Favorites" [ref=f7e403]
+                        - listitem [ref=f7e406]:
+                          - link "Arc Machines Add Arc Machines to Favorites" [ref=f7e407] [cursor=pointer]:
+                            - /url: "#view/Microsoft_Azure_ComputeHub/ComputeHubMenuBlade/~/ArcMachinesTab"
+                            - generic [ref=f7e411]: Arc Machines
+                            - button "Add Arc Machines to Favorites" [ref=f7e412]
+                        - listitem [ref=f7e415]:
+                          - link "Container instances Add Container instances to Favorites" [ref=f7e416] [cursor=pointer]:
+                            - /url: "#view/Microsoft_Azure_ComputeHub/ComputeHubMenuBlade/~/containerInstancesTab"
+                            - generic [ref=f7e420]: Container instances
+                            - button "Add Container instances to Favorites" [ref=f7e421]
+                    - listitem "Disks + images" [ref=f7e424]:
+                      - button "Toggle Disks + images" [ref=f7e425] [cursor=pointer]:
+                        - generic [ref=f7e429]: Disks + images
+                    - listitem "Capacity + placement" [ref=f7e430]:
+                      - button "Toggle Capacity + placement" [ref=f7e431] [cursor=pointer]:
+                        - generic [ref=f7e435]: Capacity + placement
+                    - listitem "Related services" [ref=f7e436]:
+                      - button "Toggle Related services" [ref=f7e437] [cursor=pointer]:
+                        - generic [ref=f7e441]: Related services
+                    - listitem "Monitoring+Operations" [ref=f7e442]:
+                      - button "Toggle Monitoring+Operations" [ref=f7e443] [cursor=pointer]:
+                        - generic [ref=f7e447]: Monitoring+Operations
+                    - listitem "Help" [ref=f7e448]:
+                      - button "Toggle Help" [ref=f7e449] [cursor=pointer]:
+                        - generic [ref=f7e453]: Help
+                  - generic [ref=f7e454]: Add or remove favorites by pressing Ctrl+Shift+F
+                - button "Hide the menu for Compute infrastructure" [expanded] [ref=f7e455] [cursor=pointer]
+              - generic [ref=f7e544]:
+                - generic [ref=f7e545]:
+                  - tablist [ref=f7e546]:
+                    - tab "Virtual machines" [selected] [ref=f7e547] [cursor=pointer]
+                    - tab "Get started" [ref=f7e550] [cursor=pointer]
+                  - generic: Required
+                - tabpanel "Virtual machines"
+          - iframe [ref=f7e561]:
+            - generic [ref=f8e10]:
+              - toolbar [ref=f8e13]:
+                - button "Create a virtual machine" [ref=f8e16]: Create
+                - button "Reservations" [ref=f8e26]
+                - button "Manage view" [ref=f8e37]
+                - separator [ref=f8e44]
+                - button "11 more items" [ref=f8e45]
+                - button "Group by none" [ref=f8e50]
+              - generic [ref=f8e58]:
+                - group [ref=f8e59]:
+                  - generic [ref=f8e62]:
+                    - searchbox "Filter for any field..." [ref=f8e66]
+                    - generic:
+                      - button "clear":
+                        - img [aria-hidden] [ref=f8e67] [cursor=pointer]
+                  - button "Subscription equals Azure for Students" [ref=f8e70]:
+                    - generic [ref=f8e72]:
+                      - generic [ref=f8e73]: Subscription
+                      - generic [ref=f8e74]: equals
+                      - generic [ref=f8e75]: Azure for Students
+                  - button "Type equals all" [ref=f8e77]:
+                    - generic [ref=f8e79]:
+                      - generic [ref=f8e80]: Type
+                      - generic [ref=f8e81]: equals
+                      - generic [ref=f8e82]: all
+                  - generic [ref=f8e83]:
+                    - button "Resource group equals all" [ref=f8e84]:
+                      - generic [ref=f8e86]:
+                        - generic [ref=f8e87]: Resource group
+                        - generic [ref=f8e88]: equals
+                        - generic [ref=f8e89]: all
+                    - button "Resource group equals all remove" [ref=f8e90]
+                  - generic [ref=f8e93]:
+                    - button "Location equals all" [ref=f8e94]:
+                      - generic [ref=f8e96]:
+                        - generic [ref=f8e97]: Location
+                        - generic [ref=f8e98]: equals
+                        - generic [ref=f8e99]: all
+                    - button "Location equals all remove" [ref=f8e100]
+                  - button "Add Filter" [ref=f8e104]
+                - generic [ref=f8e111]:
+                  - heading "No virtual machines to display" [level=2] [ref=f8e123]
+                  - generic [ref=f8e124]: Create a virtual machine that runs Linux or Windows. Select an image from the marketplace or use your own customized image.
+                  - toolbar [ref=f8e125]:
+                    - button "Create a virtual machine" [ref=f8e128]: Create
+                  - generic [ref=f8e138]:
+                    - link "Learn more about Windows virtual machines Open link in new tab" [ref=f8e140] [cursor=pointer]:
+                      - /url: https://portal.azure.com/verifyLink?href=https%3A%2F%2Fgo.microsoft.com%2Ffwlink%2Fp%2F%3Flinkid%3D847684&id=HubsExtension&viewUsed=defaultView
+                      - text: Learn more about Windows virtual machines
+                      - generic [ref=f8e141]: Open link in new tab
+                    - link "Learn more about Linux virtual machines Open link in new tab" [ref=f8e145] [cursor=pointer]:
+                      - /url: https://portal.azure.com/verifyLink?href=https%3A%2F%2Fgo.microsoft.com%2Ffwlink%2Fp%2F%3Flinkid%3D847683&id=HubsExtension&viewUsed=defaultView
+                      - text: Learn more about Linux virtual machines
+                      - generic [ref=f8e146]: Open link in new tab
+              - generic [ref=f8e149]:
+                - status [ref=f8e150]: Showing 0 of 0
+                - generic [ref=f8e151]:
+                  - button "New Browse Experience" [pressed] [ref=f8e153]
+                  - button "Give feedback" [ref=f8e157] [cursor=pointer]
+  - generic:
+    - generic:
+      - generic: Content is loading.
+      - generic: Content is ready.
+      - generic: Content is ready.

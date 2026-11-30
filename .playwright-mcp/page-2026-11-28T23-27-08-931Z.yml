@@ -1,0 +1,263 @@
+- generic [ref=f7e1]:
+  - generic [ref=f7e2]:
+    - button "Skip to main content"
+    - banner "Microsoft Azure" [ref=f7e3]:
+      - button "Show Microsoft Cloud menu" [ref=f7e5] [cursor=pointer]
+      - button "Show portal menu" [ref=f7e8] [cursor=pointer]
+      - heading [level=1] [ref=f7e11]:
+        - link "Microsoft Azure" [ref=f7e12] [cursor=pointer]:
+          - /url: "#home"
+      - search [ref=f7e15]:
+        - generic [ref=f7e17]:
+          - combobox "Search resources, services, and docs (G+/)" [ref=f7e21]
+          - generic:
+            - button "clear":
+              - img [aria-hidden] [ref=f7e22] [cursor=pointer]
+      - button "Copilot" [ref=f7e24] [cursor=pointer]
+      - generic [ref=f7e28]:
+        - button "Cloud Shell" [ref=f7e29] [cursor=pointer]
+        - button "Notifications" [ref=f7e33] [cursor=pointer]
+        - button "Settings" [ref=f7e36] [cursor=pointer]
+        - button "Support + Troubleshooting" [ref=f7e40] [cursor=pointer]
+        - button "Feedback" [ref=f7e43] [cursor=pointer]
+      - button "Account menu Currently signed in as chaabani.sidahmed1@gmail.com, under Default Directory (chaabanisidahmed1gmail.onmicrosoft.com) tenant" [ref=f7e47] [cursor=pointer]:
+        - 'generic "Name: Sidahmed Chaabani Email: chaabani.sidahmed1@gmail.com Directory: Default Directory (56f7125a-bf58-49b6-a288-cd21873a8de0) Domain: chaabanisidahmed1gmail.onmicrosoft.com Your sign in used multifactor authentication." [ref=f7e48]':
+          - generic [ref=f7e49]:
+            - generic [ref=f7e50]: chaabani.sidahmed1@gmail.com
+            - generic [ref=f7e51]: Default Directory (chaabanisidahmed1gmail.onmicrosoft.com)
+    - main [ref=f7e59]:
+      - generic [ref=f7e290]:
+        - navigation "Navigation history" [ref=f7e562]:
+          - navigation "breadcrumb" [ref=f7e565]:
+            - list [ref=f7e566]:
+              - listitem [ref=f7e567]:
+                - link "Home" [ref=f7e568] [cursor=pointer]:
+                  - /url: "#home"
+        - generic [ref=f7e301]:
+          - region "Create a virtual machine" [ref=f7e570]:
+            - generic [ref=f7e576]:
+              - heading "Create a virtual machine" [level=2] [ref=f7e577]
+              - generic [ref=f7e578]:
+                - button "More content actions" [ref=f7e580] [cursor=pointer]
+                - button "Close content 'Create a virtual machine'" [active] [ref=f7e586] [cursor=pointer]
+          - iframe [ref=f7e602]:
+            - generic [ref=f9e6]:
+              - generic [ref=f9e11]:
+                - tablist [ref=f9e12]:
+                  - tab "Basics" [selected] [ref=f9e13] [cursor=pointer]
+                  - tab "Disks" [ref=f9e18] [cursor=pointer]
+                  - tab "Networking" [ref=f9e23] [cursor=pointer]
+                  - tab "Management" [ref=f9e28] [cursor=pointer]
+                  - tab "Monitoring" [ref=f9e33] [cursor=pointer]
+                  - tab "Advanced" [ref=f9e38] [cursor=pointer]
+                  - tab "Tags" [ref=f9e43] [cursor=pointer]
+                  - tab "Review + create" [ref=f9e48] [cursor=pointer]
+                - tabpanel "Basics" [ref=f9e53]:
+                  - generic [ref=f9e55]:
+                    - generic [ref=f9e57]:
+                      - generic [ref=f9e59]:
+                        - generic [aria-hidden] [ref=f9e61]: 
+                        - status [ref=f9e62]:
+                          - generic [ref=f9e64]:
+                            - text: This is a preview of a new Create-VM experience. Features are limited in this experience and all feedback is appreciated.
+                            - button "Click here to access the previous experience." [ref=f9e65] [cursor=pointer]
+                      - generic [ref=f9e66]:
+                        - text: Create a virtual machine that runs Linux or Windows. Select an image from Azure marketplace or use your own customized image. Complete the Basics tab then Review + create to provision a virtual machine with default parameters or review each tab for full customization.
+                        - link "Learn more about virtual machines" [ref=f9e67] [cursor=pointer]:
+                          - /url: https://go.microsoft.com/fwlink/?linkid=2127231
+                          - text: Learn more
+                    - generic [ref=f9e71]:
+                      - heading "Project details" [level=3] [ref=f9e72]
+                      - generic [ref=f9e73]: Select the subscription to manage deployed resources and costs. Use resource groups like folders to organize and manage all your resources.
+                      - generic [ref=f9e74]:
+                        - generic [ref=f9e75]:
+                          - text: Subscription *
+                          - generic [aria-hidden] [ref=f9e77] [cursor=pointer]: 
+                        - generic [ref=f9e79]:
+                          - combobox "Subscription" [ref=f9e85]:
+                            - generic [ref=f9e86] [cursor=pointer]: Azure for Students
+                            - generic [ref=f9e87] [cursor=pointer]:
+                              - generic [aria-hidden]: 
+                          - progressbar [ref=f9e93]
+                      - generic [ref=f9e94]:
+                        - generic [ref=f9e96]:
+                          - text: Resource group *
+                          - generic [aria-hidden] [ref=f9e98] [cursor=pointer]: 
+                        - generic [ref=f9e102]:
+                          - combobox "Resource group" [ref=f9e106]:
+                            - generic [ref=f9e107] [cursor=pointer]: (New) Resource group
+                            - generic [ref=f9e108] [cursor=pointer]:
+                              - generic [aria-hidden]: 
+                          - button "Create new" [ref=f9e109] [cursor=pointer]
+                    - generic [ref=f9e112]:
+                      - heading "Instance details" [level=3] [ref=f9e113]
+                      - generic [ref=f9e114]:
+                        - generic [ref=f9e115]:
+                          - text: Virtual machine name *
+                          - generic [aria-hidden] [ref=f9e117] [cursor=pointer]: 
+                        - textbox "Virtual machine name" [ref=f9e124]
+                      - generic [ref=f9e127]:
+                        - generic [ref=f9e128]:
+                          - text: Region *
+                          - generic [aria-hidden] [ref=f9e130] [cursor=pointer]: 
+                        - generic [ref=f9e133]:
+                          - combobox "Region" [ref=f9e150]:
+                            - generic [ref=f9e151] [cursor=pointer]: Select existing item...
+                            - generic [ref=f9e152] [cursor=pointer]:
+                              - generic [aria-hidden]: 
+                          - button "Deploy to an Azure Extended Zone" [ref=f9e166] [cursor=pointer]
+                      - generic [ref=f9e169]:
+                        - generic [ref=f9e170]:
+                          - text: Availability options
+                          - generic [aria-hidden] [ref=f9e172] [cursor=pointer]: 
+                        - combobox "Availability options" [ref=f9e177]:
+                          - generic [ref=f9e178] [cursor=pointer]: No infrastructure redundancy required
+                          - generic [ref=f9e179] [cursor=pointer]:
+                            - generic [aria-hidden]: 
+                      - generic [ref=f9e182]:
+                        - generic [ref=f9e183]:
+                          - text: Security type
+                          - generic [aria-hidden] [ref=f9e185] [cursor=pointer]: 
+                        - generic [ref=f9e188]:
+                          - combobox "Security type" [ref=f9e190]:
+                            - generic [ref=f9e191] [cursor=pointer]: Trusted launch virtual machines
+                            - generic [ref=f9e192] [cursor=pointer]:
+                              - generic [aria-hidden]: 
+                          - button "Configure security features" [ref=f9e193] [cursor=pointer]
+                      - generic [ref=f9e196]:
+                        - generic [ref=f9e197]:
+                          - text: Image *
+                          - generic [aria-hidden] [ref=f9e199] [cursor=pointer]: 
+                        - generic [ref=f9e203]:
+                          - combobox "Image" [ref=f9e205]:
+                            - generic [ref=f9e207] [cursor=pointer]:
+                              - img "Ubuntu Server 24.04 LTS" [ref=f9e209]
+                              - generic [ref=f9e210]: Ubuntu Server 24.04 LTS - x64 Gen2
+                            - generic [ref=f9e211] [cursor=pointer]:
+                              - generic [aria-hidden]: 
+                          - generic [ref=f9e213]:
+                            - link "See all images" [ref=f9e214] [cursor=pointer]:
+                              - /url: https://portal.azure.com/#blade/Microsoft_Azure_Marketplace/MarketplaceOffersBlade/subscription/%7B%22subscriptionId%22%3A%22429a092c-47fe-4bbe-bc11-7d1f4075d6be%22%2C%22uniqueDisplayName%22%3A%22Azure%20for%20Students%22%7D/showDisks//showSharedImages/true/showDirectSharedImages/true/showCommunityImages/true/fromContext/VM/source/%7B%22referrer%22%3A%22Microsoft_Azure_AzFleet.CreateComputeFleet.ReactView.ImageDropDown%22%7D
+                            - text: "|"
+                            - button "Configure VM generation" [ref=f9e215] [cursor=pointer]
+                      - generic [ref=f9e222]:
+                        - generic [ref=f9e223]:
+                          - text: VM architecture *
+                          - generic [aria-hidden] [ref=f9e225] [cursor=pointer]: 
+                        - radiogroup [ref=f9e231]:
+                          - generic [ref=f9e232]:
+                            - generic [ref=f9e234]:
+                              - radio "VM architecture Arm64" [ref=f9e235]
+                              - generic [ref=f9e236] [cursor=pointer]: Arm64
+                            - generic [ref=f9e239]:
+                              - radio "VM architecture x64" [checked] [ref=f9e240]
+                              - generic [ref=f9e241] [cursor=pointer]: x64
+                      - generic [ref=f9e245]:
+                        - generic [ref=f9e246]:
+                          - text: Size *
+                          - generic [aria-hidden] [ref=f9e248] [cursor=pointer]: 
+                        - generic [ref=f9e251]:
+                          - combobox "Size" [disabled] [ref=f9e254]:
+                            - generic [ref=f9e256]:
+                              - generic [aria-hidden]: 
+                          - button "See all sizes" [disabled] [ref=f9e257]
+                      - generic [ref=f9e260]:
+                        - generic [ref=f9e261]:
+                          - text: Run with Azure Spot discount
+                          - generic [aria-hidden] [ref=f9e263] [cursor=pointer]: 
+                        - generic [ref=f9e267]:
+                          - checkbox "Run with Azure Spot discount" [ref=f9e268]
+                          - generic [aria-hidden] [ref=f9e271] [cursor=pointer]: 
+                    - generic [ref=f9e274]:
+                      - heading "Administrator account" [level=3] [ref=f9e275]
+                      - generic [ref=f9e276]:
+                        - generic [ref=f9e277]:
+                          - text: Authentication type *
+                          - generic [aria-hidden] [ref=f9e279] [cursor=pointer]: 
+                        - generic [ref=f9e282]:
+                          - radiogroup "Authentication type" [ref=f9e283]:
+                            - radiogroup "Authentication type" [ref=f9e284]:
+                              - generic [ref=f9e285]:
+                                - generic [ref=f9e287]:
+                                  - radio "SSH public key" [checked] [ref=f9e288]
+                                  - generic [ref=f9e289] [cursor=pointer]: SSH public key
+                                - generic [ref=f9e292]:
+                                  - radio "Password" [ref=f9e293]
+                                  - generic [ref=f9e294] [cursor=pointer]: Password
+                          - generic [ref=f9e297]:
+                            - generic [aria-hidden] [ref=f9e299]: 
+                            - status [ref=f9e300]:
+                              - generic [ref=f9e301]: Azure now automatically generates an SSH key pair for you and allows you to store it for future use. It is a fast, simple, and secure way to connect to your virtual machine.
+                      - generic [ref=f9e304]:
+                        - generic [ref=f9e305]:
+                          - text: Username *
+                          - generic [aria-hidden] [ref=f9e307] [cursor=pointer]: 
+                        - textbox "Username" [ref=f9e314]: azureuser
+                      - generic [ref=f9e317]:
+                        - generic [ref=f9e318]:
+                          - text: SSH public key source *
+                          - generic [aria-hidden] [ref=f9e320] [cursor=pointer]: 
+                        - combobox "SSH public key source" [ref=f9e325]:
+                          - generic [ref=f9e326] [cursor=pointer]: Generate new key pair
+                          - generic [ref=f9e327] [cursor=pointer]:
+                            - generic [aria-hidden]: 
+                      - generic [ref=f9e330]:
+                        - generic [ref=f9e331]:
+                          - text: SSH Key Type *
+                          - generic [aria-hidden] [ref=f9e333] [cursor=pointer]: 
+                        - radiogroup "SSH Key Type" [ref=f9e337]:
+                          - radiogroup "SSH Key Type" [ref=f9e338]:
+                            - generic [ref=f9e339]:
+                              - generic [ref=f9e341]:
+                                - radio "RSA SSH Format" [checked] [ref=f9e342]
+                                - generic [ref=f9e343] [cursor=pointer]: RSA SSH Format
+                              - generic [ref=f9e346]:
+                                - radio "Ed25519 SSH Format" [ref=f9e347]
+                                - generic [ref=f9e348] [cursor=pointer]: Ed25519 SSH Format
+                      - generic [ref=f9e352]:
+                        - generic [ref=f9e353]:
+                          - text: Key pair name *
+                          - generic [aria-hidden] [ref=f9e355] [cursor=pointer]: 
+                        - textbox "Key pair name" [ref=f9e362]
+                    - generic [ref=f9e365]:
+                      - heading "Inbound port rules" [level=3] [ref=f9e366]
+                      - generic [ref=f9e367]: Select which virtual machine network ports are accessible from the public internet. You can specify more limited or granular network access on the Networking tab.
+                      - generic [ref=f9e368]:
+                        - generic [ref=f9e369]:
+                          - text: Public inbound ports *
+                          - generic [aria-hidden] [ref=f9e371] [cursor=pointer]: 
+                        - generic "Public inbound ports" [ref=f9e375]:
+                          - radiogroup [ref=f9e376]:
+                            - generic [ref=f9e377]:
+                              - generic [ref=f9e379]:
+                                - radio "None" [ref=f9e380]
+                                - generic [ref=f9e381] [cursor=pointer]: None
+                              - generic [ref=f9e384]:
+                                - radio "Allow selected ports" [checked] [ref=f9e385]
+                                - generic [ref=f9e386] [cursor=pointer]: Allow selected ports
+                      - generic [ref=f9e390]:
+                        - generic [ref=f9e391]: Select inbound ports *
+                        - generic [ref=f9e395]:
+                          - combobox "Select inbound ports" [ref=f9e397]:
+                            - generic [ref=f9e398] [cursor=pointer]: SSH (22)
+                            - generic [ref=f9e399] [cursor=pointer]:
+                              - generic [aria-hidden]: 
+                          - generic [ref=f9e401]:
+                            - generic [aria-hidden] [ref=f9e403]: 
+                            - status [ref=f9e404]:
+                              - generic "This will allow all IP addresses to access your virtual machine." [ref=f9e405]: This will allow all IP addresses to access your virtual machine.This is only recommended for testing. Use the Advanced controls in the Networking tab to create rules to limit inbound traffic to known IP addresses.
+              - generic [ref=f9e430]:
+                - button "Previous step of the form" [disabled] [ref=f9e431]:
+                  - generic [ref=f9e432]: Previous
+                - 'button "Next: Disks" [ref=f9e435] [cursor=pointer]':
+                  - generic [ref=f9e436]: Next
+                - button "Review + create" [ref=f9e439] [cursor=pointer]
+                - button "Give feedback" [ref=f9e444] [cursor=pointer]:
+                  - generic [aria-hidden] [ref=f9e445]: 
+                  - text: Give feedback
+  - generic:
+    - generic: Content closed.
+    - generic:
+      - generic: Content is loading.
+      - generic: Content is ready.
+      - generic: Content is ready.

@@ -1,0 +1,37 @@
+- generic [active] [ref=f12e1]:
+  - generic [ref=f12e2]:
+    - button "Skip to main content"
+    - banner "Microsoft Azure" [ref=f12e3]:
+      - button "Show Microsoft Cloud menu" [ref=f12e5] [cursor=pointer]
+      - button "Show portal menu" [ref=f12e8] [cursor=pointer]
+      - heading [level=1] [ref=f12e11]:
+        - link "Microsoft Azure" [ref=f12e12] [cursor=pointer]:
+          - /url: "#home"
+      - search [ref=f12e15]:
+        - generic [ref=f12e17]:
+          - combobox "Search resources, services, and docs (G+/)" [ref=f12e21]
+          - generic:
+            - button "clear":
+              - img [aria-hidden] [ref=f12e22] [cursor=pointer]
+      - button "Copilot" [ref=f12e24] [cursor=pointer]
+      - generic [ref=f12e28]:
+        - button "Cloud Shell" [ref=f12e29] [cursor=pointer]
+        - button "Notifications" [ref=f12e33] [cursor=pointer]
+        - button "Settings" [ref=f12e36] [cursor=pointer]
+        - button "Support + Troubleshooting" [ref=f12e40] [cursor=pointer]
+        - button "Feedback" [ref=f12e43] [cursor=pointer]
+      - button "Account menu Currently signed in as chaabani.sidahmed1@gmail.com, under Default Directory (chaabanisidahmed1gmail.onmicrosoft.com) tenant" [ref=f12e47] [cursor=pointer]:
+        - 'generic "Name: Sidahmed Chaabani Email: chaabani.sidahmed1@gmail.com Directory: Default Directory (56f7125a-bf58-49b6-a288-cd21873a8de0) Domain: chaabanisidahmed1gmail.onmicrosoft.com Your sign in used multifactor authentication." [ref=f12e48]':
+          - generic [ref=f12e49]:
+            - generic [ref=f12e50]: chaabani.sidahmed1@gmail.com
+            - generic [ref=f12e51]: Default Directory (chaabanisidahmed1gmail.onmicrosoft.com)
+    - main [ref=f12e59]:
+      - generic [ref=f12e60]:
+        - navigation "Navigation history" [ref=f12e63]:
+          - navigation "breadcrumb" [ref=f12e65]:
+            - list [ref=f12e66]:
+              - listitem [ref=f12e67]:
+                - link "Home" [ref=f12e68] [cursor=pointer]:
+                  - /url: "#home"
+        - region [ref=f12e70]
+  - generic: Content closed.
