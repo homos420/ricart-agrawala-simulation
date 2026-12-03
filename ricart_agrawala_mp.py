@@ -12,6 +12,7 @@ import multiprocessing as mp
 import os
 import queue
 import time
+from typing import Callable
 
 from ricart_agrawala import CSRequest, MsgType, State, parse_process_id, prompt_int, prompt_requests
 
@@ -52,6 +53,8 @@ class AuditEvent:
     msg_type: MsgType | None = None
     req_ts: int | None = None
     exit_lamport: int | None = None
+    target_id: int | None = None
+    deferred: tuple[int, ...] = ()
 
 
 class WorkerNode:
@@ -99,6 +102,7 @@ class WorkerNode:
                 lamport_clock=self.clock,
                 state_name=self.state.name,
                 detail=detail,
+                deferred=tuple(self.deferred),
                 **extra,  # type: ignore[arg-type]
             )
         )
@@ -106,7 +110,7 @@ class WorkerNode:
     def _send(self, target_id: int, msg: Message) -> None:
         """Send a message directly to another OS process's inbox queue."""
         self.inboxes[target_id].put(msg)
-        self._emit("MSG_SENT", msg_type=msg.msg_type)
+        self._emit("MSG_SENT", msg_type=msg.msg_type, target_id=target_id, req_ts=msg.timestamp)
 
     def start_request(self) -> None:
         """Initiate a Critical Section request by multicasting REQUEST to all peers."""
@@ -192,15 +196,18 @@ class WorkerNode:
                 "LOG",
                 f"<<< EXITED Critical Section (lamport_exit={exit_lamport}; sending deferred REPLY to [{targets}])",
             )
+        else:
+            self._emit("LOG", f"<<< EXITED Critical Section (lamport_exit={exit_lamport}; no deferred replies)")
+
+        # Emit EXIT_CS before sending deferred REPLYs so the audit log observes exit before next entry.
+        self._emit("EXIT_CS", exit_lamport=exit_lamport)
+
+        if self.deferred:
             for peer_id in self.deferred:
                 self.clock += 1
                 reply = Message(MsgType.REPLY, self.clock, self.id)
                 self._send(peer_id, reply)
             self.deferred.clear()
-        else:
-            self._emit("LOG", f"<<< EXITED Critical Section (lamport_exit={exit_lamport}; no deferred replies)")
-
-        self._emit("EXIT_CS", exit_lamport=exit_lamport)
 
     def run(self) -> None:
         """Main event loop for this OS process.
@@ -268,6 +275,7 @@ def run_multiprocess_simulation(
     requests: list[CSRequest],
     cs_duration: float = 0.5,
     verbose: bool = True,
+    on_event: Callable[[AuditEvent], None] | None = None,
 ) -> tuple[list[tuple[int, int, float, float, int, int]], dict[MsgType, int], dict[int, int]]:
     """Spawn N OS processes, run Ricart–Agrawala, and verify mutual exclusion.
 
@@ -321,6 +329,8 @@ def run_multiprocess_simulation(
     try:
         while completed_cs < total_requests:
             ev: AuditEvent = event_queue.get()
+            if on_event is not None:
+                on_event(ev)
             if ev.kind == "MSG_SENT" and ev.msg_type is not None:
                 message_counts[ev.msg_type] += 1
                 continue
